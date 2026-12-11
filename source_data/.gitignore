@@ -1,0 +1,19 @@
+# Registered-access CNeuroMod data, fetched by `invoke fetch`.
+cneuromod.all
+
+# Public pictures, fetched by `invoke fetch-public`.
+thingsplus/
+open_pictures/
+
+# Guard: raw volumes, betas, stimuli and videos must never be committed.
+*.nii
+*.nii.gz
+*.h5
+*.npy
+*.jpg
+*.zip
+*.mkv
+*.mp4
+
+# Provenance is tracked: it records what the inputs actually were.
+!MANIFEST.json

@@ -1,0 +1,554 @@
+{
+ "source": "sub-01, ses-01, run 1",
+ "tr_s": 1.49,
+ "echo_time_s": 0.037,
+ "flip_angle": 52,
+ "multiband": 4,
+ "scanner": "Siemens Prisma fit",
+ "field_t": 3,
+ "n_trials": 60,
+ "trial_s": 4.47,
+ "image_s": 2.98,
+ "trials": [
+  {
+   "onset": 3.0,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": null,
+   "error": null
+  },
+  {
+   "onset": 7.47,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": null,
+   "error": null
+  },
+  {
+   "onset": 11.94,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": null,
+   "error": null
+  },
+  {
+   "onset": 16.41,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": null,
+   "error": null
+  },
+  {
+   "onset": 20.88,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": null,
+   "error": null
+  },
+  {
+   "onset": 25.35,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": null,
+   "error": null
+  },
+  {
+   "onset": 29.82,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": null,
+   "error": null
+  },
+  {
+   "onset": 34.29,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": null,
+   "error": null
+  },
+  {
+   "onset": 38.76,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": null,
+   "error": null
+  },
+  {
+   "onset": 43.23,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -1,
+   "error": false
+  },
+  {
+   "onset": 47.7,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 52.17,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 56.64,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 61.11,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 65.58,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 70.05,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 74.52,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 78.99,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 83.46,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 87.93,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 92.4,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 96.87,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 101.34,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 105.81,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 110.28,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 114.75,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 119.22,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 123.69,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 128.16,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 132.63,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 137.1,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 141.57,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 146.04,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 150.51,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 154.98,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 159.45,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 163.92,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 168.39,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 172.86,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 177.33,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 181.8,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 186.27,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 190.74,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 195.21,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 199.68,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 204.15,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 208.62,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 213.09,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 217.56,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 222.03,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 226.5,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 230.97,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 235.44,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 239.91,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 244.38,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 248.85,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-within",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 253.32,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 257.79,
+   "duration": 2.98,
+   "condition": "unseen",
+   "subcondition": "unseen-between",
+   "repetition": 1,
+   "response": -2,
+   "error": false
+  },
+  {
+   "onset": 262.26,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  },
+  {
+   "onset": 266.73,
+   "duration": 2.98,
+   "condition": "seen",
+   "subcondition": "seen-within",
+   "repetition": 2,
+   "response": 2,
+   "error": false
+  }
+ ]
+}

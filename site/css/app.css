@@ -1,0 +1,123 @@
+/* Layout and palette of the CNeuroMod dataset players (cndash player.css): a header with the
+   title and selectors, then panels ("lanes") in two columns. */
+:root { --bg: #121418; --panel: #1b1e25; --line: #323743; --text: #d8dce3; --dim: #8a8e97; --accent: #fa4; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 system-ui, sans-serif; }
+body { min-width: 640px; }
+a { color: var(--accent); }
+#app { margin: 0 auto; padding: 10px 16px 30px; }
+[hidden] { display: none !important; }
+header { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; margin-bottom: 8px; }
+h1 { font-size: 18px; margin: 0; font-weight: 600; }
+h2 { font-size: 13px; margin: 0; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--dim); }
+p { margin: 0 0 8px; }
+code { font-size: 12px; background: #262a33; padding: 0 4px; border-radius: 3px; }
+#selectors { display: flex; gap: 14px; flex-wrap: wrap; }
+.selector { display: inline-flex; align-items: center; gap: 6px; color: var(--dim); }
+select, button { background: #262a33; color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: 3px 8px; font: inherit; }
+select:disabled { opacity: .5; }
+button { cursor: pointer; }
+button:hover { background: #2f3440; }
+.error { background: #4a1f1f; border: 1px solid #a33; color: #fcc; padding: 8px 12px; margin: 6px 0; border-radius: 4px; }
+.status { color: var(--accent); margin: 4px 0; }
+.status:empty { display: none; }
+.hint { color: var(--dim); font-size: 12px; }
+.view-switch { display: inline-flex; }
+.view-switch .btn { border-radius: 0; }
+.view-switch .btn + .btn { border-left: none; }
+.view-switch .btn:first-child { border-radius: 4px 0 0 4px; }
+.view-switch .btn:last-child { border-radius: 0 4px 4px 0; }
+.view-switch .btn[aria-pressed="true"], .view-switch .btn[aria-selected="true"] { background: #3a4150; color: var(--accent); }
+
+/* Wide screen: the top images (a scrolling frame) take the left half of the screen, the brain the
+   right half with the region and value panels under it; narrow: one column, the images in a
+   horizontal scroller. */
+#layout { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 10px; align-items: start; }
+#col-images, #col-dist { min-width: 0; }
+#lane-dist { padding: 6px; }
+#lane-images { padding: 6px; }
+#lane-images .lane-header h2 { font-size: 13px; }
+.cards { grid-auto-flow: column; grid-auto-columns: 104px; grid-template-columns: none; overflow-x: auto; padding-bottom: 4px; }
+@media (min-width: 900px) {
+  #layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  #col-images, #col-dist { grid-row: span 2; position: sticky; top: 8px; }
+  #col-controls { grid-column: 2; }
+  /* Noise ceiling tab: no image lane, the brain on the left and its controls on the right */
+  #layout.no-images #col-controls { grid-row: 1; }
+  .cards { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    overflow-x: hidden; overflow-y: auto; max-height: calc(100vh - 90px); padding-right: 4px; }
+}
+.lane { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; margin-bottom: 10px; }
+.lane-header { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; flex-wrap: wrap; }
+.opt { font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+.field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--dim); margin-bottom: 6px; }
+input[type="range"] { width: 100%; accent-color: var(--accent); }
+
+.brain-box { background: #000; min-height: 240px; }
+.brain-view { margin: 0 auto; position: relative; }
+/* Zoomed flat map: the whole map in the top-right corner, the zoomed part boxed. */
+.brain-thumb { position: absolute; top: 6px; right: 6px; padding: 3px; line-height: 0; background: rgba(0, 0, 0, .75); border: 1px solid var(--line); border-radius: 4px; cursor: zoom-out; }
+.brain-thumb:hover { background: rgba(0, 0, 0, .9); border-color: var(--dim); }
+.brain-thumb canvas { display: block; height: auto; }
+.brain-canvas { display: block; cursor: crosshair; touch-action: none; }
+.brain-readout { margin-top: 6px; font-family: monospace; min-height: 1.4em; }
+#layer-about { margin: 4px 0 0; }
+.region-selector { margin-bottom: 4px; }
+.region-selector select { font-weight: 600; }
+#roi-about, #images-hint { margin: 0 0 6px; }
+
+.swatch, .dot { display: inline-block; width: 11px; height: 11px; border-radius: 2px; flex: none; }
+.dot { border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.colorbar { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--dim); margin-bottom: 6px; }
+.colorbar .bar { flex: 1; height: 8px; border-radius: 4px; }
+
+.sources p { max-width: 120ch; }
+
+/* Paradigm tab */
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; margin: 0 0 10px; }
+.facts dt { color: var(--dim); }
+.facts dd { margin: 0; }
+.schematic { margin: 0 0 10px; max-width: 900px; }
+.schematic svg { width: 100%; height: auto; display: block; }
+.sch-label { fill: var(--text); font-size: 15px; font-weight: 600; }
+.sch-tick { fill: var(--dim); font-size: 13px; }
+.sch-axis { stroke: var(--dim); stroke-width: 1; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 4px; font-size: 12px; color: var(--dim); }
+.legend-item { display: inline-flex; align-items: center; gap: 4px; }
+table { border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 3px 14px 3px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--dim); font-weight: 600; }
+
+/* Image lane */
+.cards { display: grid; gap: 8px; margin-bottom: 8px; }
+.card { display: flex; flex-direction: column; align-items: stretch; gap: 3px; padding: 5px; text-align: left; background: #20242c; border: 1px solid var(--line); }
+.card[aria-pressed="true"] { border-color: var(--accent); background: #2a2620; }
+.card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 3px; background: #000; }
+.card .rank { color: var(--dim); font-size: 10px; }
+.card { font-size: 11px; }
+.card .name { font-weight: 600; font-size: 12px; overflow-wrap: anywhere; }
+.card .beta { font-family: monospace; font-size: 12px; }
+.chips { display: flex; gap: 3px; flex-wrap: wrap; min-height: 15px; }
+.chip { font-size: 10px; padding: 0 5px; border-radius: 7px; color: #fff; }
+.strip-label { fill: var(--dim); font-size: 11px; }
+.card .no-picture { width: 100%; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6px; border-radius: 3px; background: #000; border: 1px dashed var(--line); color: var(--dim); font-size: 13px; }
+.card img.open { object-fit: contain; }
+.card .text-card { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; text-align: left; font-size: 10px; }
+.text-card .tc-concept { color: var(--text); font-weight: 600; font-size: 12px; overflow-wrap: anywhere; margin-bottom: 2px; }
+.text-card .tc-sub { font-size: 9px; text-transform: uppercase; letter-spacing: .04em; }
+.text-card .tc-row { display: flex; align-items: center; gap: 4px; }
+.text-card .tc-row.on { color: var(--text); }
+.text-card .tc-dot { width: 7px; height: 7px; border-radius: 50%; border: 1px solid var(--dim); }
+.credits { font-size: 10px; color: var(--dim); margin-top: 2px; }
+.credits .credits-title { font-weight: 600; }
+.credits ul { margin: 2px 0 0; padding-left: 14px; }
+.credits a { color: inherit; text-decoration: underline; }
+
+/* Distributions tab: the strip of the selected region. */
+.dists { display: grid; gap: 8px; }
+.dist { display: block; width: 100%; text-align: left; background: #20242c; border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px; color: inherit; font: inherit; }
+.dist svg { width: 100%; height: auto; display: block; }
+.dist .hint { margin: 4px 0 0; }
+.dist-legend { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+.legend-flag { display: inline-flex; align-items: center; gap: 3px; }
+.legend-cell { width: 11px; height: 11px; border-radius: 2px; display: inline-block; }

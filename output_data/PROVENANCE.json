@@ -1,0 +1,2810 @@
+{
+  "command": "/home/pbellec/git/things.dash/.venv/bin/invoke run",
+  "environment": {
+    "lockfiles": {
+      "uv.lock": "917d3dcff24f5d26d0b7f4cd88f9ef2c865eb0879cf9d89a0968c5aff1072b5c"
+    },
+    "packages": {
+      "airoh": "0.6.0",
+      "cndash": "0.7.0",
+      "invoke": "3.0.3",
+      "matplotlib": "3.11.2",
+      "nilearn": "0.14.1",
+      "pytest": "9.2.0",
+      "ruff": "0.17.6"
+    },
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.14.0"
+  },
+  "inputs": {
+    "assets": {
+      "anat_pycortex": {
+        "commit": "96131fbc75baf3ffee186f5530801329051e3453",
+        "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/anat/pycortex",
+        "sha256": null
+      },
+      "anat_smriprep": {
+        "commit": "e64619e2839d6ad5babb58ce029c22aa86f14c5e",
+        "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/anat/smriprep",
+        "sha256": null
+      },
+      "cneuromod_all": {
+        "commit": "47f1fdc5a71cfd07e6c21b888d5eb078feb83189",
+        "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all",
+        "sha256": null
+      },
+      "floc_rois": {
+        "commit": "a9f73a553d9144d9374b0214c4e0b2def1e89434",
+        "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/floc/rois",
+        "sha256": null
+      },
+      "things_bids": {
+        "commit": "b17d3697171824c198ebc6f15fe7ceee9a1f526f",
+        "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/things/bids",
+        "sha256": null
+      },
+      "things_glmsingle": {
+        "commit": "402583d98abd59a243f400f79af0751ade7c43bf",
+        "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/things/glmsingle",
+        "sha256": null
+      }
+    },
+    "manifest_file": "source_data/MANIFEST.json",
+    "manifest_sha256": "2693e9a549bf31b22c4fd1718d054855112fe5920f6954627e5ddb02bbcd86ed"
+  },
+  "outputs": {
+    "site/brainsprite.js": {
+      "sha256": "8ed89501bc14ca7a428907419226ae71ba00aeaf6a9da91b983d2bdac687ec2b",
+      "size_bytes": 20912
+    },
+    "site/build.json": {
+      "sha256": "adf48fa7397617238c5ca1230a4947e7e1dad9d32c64509d5158fe687c113210",
+      "size_bytes": 27
+    },
+    "site/css/app.css": {
+      "sha256": "acc88c812cb565ff3a418c9840eaef22b32c7fe2d072f6eedb5f5c73ef33bb41",
+      "size_bytes": 8201
+    },
+    "site/data/concepts/alligator.webp": {
+      "sha256": "57120f92c12310217a7a45f9d16cfa7abb5a9dbbd2d1a32c77935c1767368dee",
+      "size_bytes": 2552
+    },
+    "site/data/concepts/baby.webp": {
+      "sha256": "b8937b47bd46306feb18a80ab08a84c5067f8b132174c08aad791b9dec2dc6f6",
+      "size_bytes": 2314
+    },
+    "site/data/concepts/beard.webp": {
+      "sha256": "4786ba6d451a9e0674a98787f62a3b00894be61e05e97ac34684cf9193eaf110",
+      "size_bytes": 2058
+    },
+    "site/data/concepts/bench.webp": {
+      "sha256": "0f4edea1de029dc354f3f5aa0c9f3d7cb3d28cb4772f14491ec64b2d79e91744",
+      "size_bytes": 2850
+    },
+    "site/data/concepts/blazer.webp": {
+      "sha256": "08edcdbf7e275bc9dc0e8fe54bceb0cca8c766fde366910f220a5b4d5711c5bf",
+      "size_bytes": 852
+    },
+    "site/data/concepts/blowtorch.webp": {
+      "sha256": "b92d24ad1cc71370e5b19a107d9b7a7942bb775c81cfb4b6affe046a41aa7ae3",
+      "size_bytes": 680
+    },
+    "site/data/concepts/boat.webp": {
+      "sha256": "4c3258ec9b2418776bed113d03723f62e5c9aac919378fe8303052781e7531ca",
+      "size_bytes": 1354
+    },
+    "site/data/concepts/boy.webp": {
+      "sha256": "e1b2c3ddfc6529dbaf6206337a0e512f95b978ae3f438b86731b685e5ea4d4b0",
+      "size_bytes": 1954
+    },
+    "site/data/concepts/bracket.webp": {
+      "sha256": "8d88556591c04c39cd07aef450b4534af3de4ae1ae56d036fce59c06bd12540e",
+      "size_bytes": 1028
+    },
+    "site/data/concepts/bumper.webp": {
+      "sha256": "ddf7a99126fd2aa0395ab1f13f8cd6131515c7a203fb673dfa17f121d0a03bff",
+      "size_bytes": 1628
+    },
+    "site/data/concepts/bunkbed.webp": {
+      "sha256": "7c438c93f5363d450ca3522a048e85610d271f1d7227aaedc0f24aa887672779",
+      "size_bytes": 1970
+    },
+    "site/data/concepts/bush.webp": {
+      "sha256": "f3131adf4c7682257155789d2ed88fadafa457109e612d0d8b6e46af13aac170",
+      "size_bytes": 2668
+    },
+    "site/data/concepts/cannon.webp": {
+      "sha256": "6d12127cfa868c6a8a0770364fa57d1461345ddd604e593143dd8ed36befc147",
+      "size_bytes": 2652
+    },
+    "site/data/concepts/car.webp": {
+      "sha256": "34fbeee5f2673f5f41633bb465d7cea26262193770f18f42afe4edbc1a142c8c",
+      "size_bytes": 2450
+    },
+    "site/data/concepts/cassette.webp": {
+      "sha256": "6107798c4ec9fb3e34449ff02560d93c0fc0a8791ef58022484a5186e4df5ee8",
+      "size_bytes": 1804
+    },
+    "site/data/concepts/cello.webp": {
+      "sha256": "07d9308f241701a63f45094f3278507d5e26776652ffcd080929b5cee99da2b4",
+      "size_bytes": 2162
+    },
+    "site/data/concepts/chest1.webp": {
+      "sha256": "3f0305cd4f451df359e96a351a8c64f4eb2d8952c14a0f1b8917e3a9f24868f1",
+      "size_bytes": 1208
+    },
+    "site/data/concepts/chicken_wire.webp": {
+      "sha256": "b222a17bbc2710d1e29f2a48e0c7ad4b72cc282a9dfd4ce896286e6c11ae5d74",
+      "size_bytes": 2894
+    },
+    "site/data/concepts/chin.webp": {
+      "sha256": "a7a15b27f1a4bf04c59c98304bfbeeae1f727eeb9f84e75d1e8a140ca56f4ce0",
+      "size_bytes": 460
+    },
+    "site/data/concepts/clarinet.webp": {
+      "sha256": "2984500fb864598768fd0ede261e89f11b4af50a90f8f601a407bc374cfab56d",
+      "size_bytes": 1818
+    },
+    "site/data/concepts/coat.webp": {
+      "sha256": "b6d78088c25563707dd9e4b1528160854baa15ed1c6c0976ecf895fb11c092ba",
+      "size_bytes": 1686
+    },
+    "site/data/concepts/corn.webp": {
+      "sha256": "96cea4f824aba9b58075dbf87b7d5c316ae1d10bcb9963d95c77afa483e014c5",
+      "size_bytes": 1884
+    },
+    "site/data/concepts/crayon.webp": {
+      "sha256": "00e1ad1beea4bcf97f6d59295729fe52ad8df05834ac5e105b048af03c63ede7",
+      "size_bytes": 2872
+    },
+    "site/data/concepts/cup.webp": {
+      "sha256": "4f720eb7b490c7073bc11fe81feb84fef96fcb7764a62761fd98580f2ced3073",
+      "size_bytes": 1076
+    },
+    "site/data/concepts/curtain.webp": {
+      "sha256": "ced998dd14f2175a3a977276cded606148d589890300bcf2679a5edf5815c4d5",
+      "size_bytes": 1570
+    },
+    "site/data/concepts/dog.webp": {
+      "sha256": "b92203c34cf0b27c4b614ea960e18842543e4f1b370af53605a55fbafd7d5652",
+      "size_bytes": 2132
+    },
+    "site/data/concepts/doll.webp": {
+      "sha256": "b46454c062b5d2a3f091e4bac0a95a636091fc5731cc61a02970d74aacf85691",
+      "size_bytes": 2560
+    },
+    "site/data/concepts/drawer.webp": {
+      "sha256": "e83e5743141c627534d8510a720f811494df198427e8d13712aada8d00cb902e",
+      "size_bytes": 636
+    },
+    "site/data/concepts/easel.webp": {
+      "sha256": "a49d04afd31ebf2959c87a8f453e2ec881c7704debbf60dd300b57e1c38363b8",
+      "size_bytes": 2608
+    },
+    "site/data/concepts/elephant.webp": {
+      "sha256": "614cec55ecf5fb81e2348a0680c20a9faea2dca4f673daafe2797e78e0d021fc",
+      "size_bytes": 1540
+    },
+    "site/data/concepts/eye.webp": {
+      "sha256": "ca3595e1d96ed66aa77519dc705c73eca800e58417b04a7866c674fccf88647e",
+      "size_bytes": 1152
+    },
+    "site/data/concepts/face.webp": {
+      "sha256": "6084d10b962c5e516a1e3e1bfa00508fecbb038793eda40814a0aacbac876d1e",
+      "size_bytes": 1258
+    },
+    "site/data/concepts/fence.webp": {
+      "sha256": "4e7f12e2b0874919b26ed122db559e7a5be3caf004a7c72432a04a54258a69e0",
+      "size_bytes": 2160
+    },
+    "site/data/concepts/fig.webp": {
+      "sha256": "2cabf83854632890fdeb34ace101a3d56b4fb2214814d1742fab32d53a16f627",
+      "size_bytes": 2306
+    },
+    "site/data/concepts/floss.webp": {
+      "sha256": "294ad9a496fe48f2f249bb3f9c58a7538219e3a6b6a2255dcf10dc9346a7f0a2",
+      "size_bytes": 1100
+    },
+    "site/data/concepts/footbath.webp": {
+      "sha256": "36887f9ba27cbf7c0684e169cc70f4c87d65b6131043e00d496b896070e25a4c",
+      "size_bytes": 968
+    },
+    "site/data/concepts/gargoyle.webp": {
+      "sha256": "9139d303c3662f78e1bab6b0f527d6cf11040ad2702ee16961ef93213ae837ae",
+      "size_bytes": 1508
+    },
+    "site/data/concepts/girl.webp": {
+      "sha256": "10deadc574bea20ec59f1e8d71d549074dab1cc914799fcf98d9a84ae387d0f4",
+      "size_bytes": 1716
+    },
+    "site/data/concepts/guardrail.webp": {
+      "sha256": "bf062e39eaf938e20f8af2a67f7fb4ddf4625a4fedb2e374ecd0e95136e47f4e",
+      "size_bytes": 1958
+    },
+    "site/data/concepts/hamster.webp": {
+      "sha256": "95e7c6b70ac84164148584e872a49a18b6b6fe65e75b7c9af4004c6078e8923f",
+      "size_bytes": 1294
+    },
+    "site/data/concepts/handcuff.webp": {
+      "sha256": "29f146fb93c1d07c59b83ca3fe33e0fbca355f5547f3d6c061a79250b3f42831",
+      "size_bytes": 872
+    },
+    "site/data/concepts/headlight.webp": {
+      "sha256": "230ae9a6d447fd786b755f57a33d05282099e70907d00c56c0d585cf8c719c58",
+      "size_bytes": 1772
+    },
+    "site/data/concepts/hedge.webp": {
+      "sha256": "68dfa6be0b4c30a7d7214c3a8edf5ad76ce9b70dcedccd9fd13388e9b1011dc5",
+      "size_bytes": 2910
+    },
+    "site/data/concepts/hip.webp": {
+      "sha256": "e3e783a18d019c07d6c41b2610b91c16fdac4bf622b14ebf55a53c4a899a978c",
+      "size_bytes": 944
+    },
+    "site/data/concepts/hood.webp": {
+      "sha256": "85ee49f756d3cbafad0ba36b684d7c47ff0901fc09d45d65ef0518c699597aba",
+      "size_bytes": 1686
+    },
+    "site/data/concepts/horse.webp": {
+      "sha256": "bdad95a6bdcb78ca32a9b2235c146b081de8cd510d48feab4c52fdb7262124ee",
+      "size_bytes": 2486
+    },
+    "site/data/concepts/hula_hoop.webp": {
+      "sha256": "02dd8ee90b84156577ef60072860253310c681abfef1d0d2ae3180ff3bf2e3f7",
+      "size_bytes": 2894
+    },
+    "site/data/concepts/joystick.webp": {
+      "sha256": "4af2b0d2f012fd46126643f602dc79fd2301523fc9854baf3f34d1daa6e98b4c",
+      "size_bytes": 1228
+    },
+    "site/data/concepts/jumpsuit.webp": {
+      "sha256": "8319516383032459b3bd471ca4ab2d50ba34477f3dda1ef5b9a504d24057d76e",
+      "size_bytes": 1536
+    },
+    "site/data/concepts/kaleidoscope.webp": {
+      "sha256": "ccfa76dda6c39a0da97f42d97e735e0baf6e8b67e902a348bf8a5e39015b498d",
+      "size_bytes": 1926
+    },
+    "site/data/concepts/kangaroo.webp": {
+      "sha256": "159318680be5e617bea0f34697a4b096ed478c6e4224eb77b27d0ace8b65ab78",
+      "size_bytes": 2692
+    },
+    "site/data/concepts/kimono.webp": {
+      "sha256": "472eeac0f164b2fef556dc2fb0944e3ef0ea2808767216a537e5b790281c0b99",
+      "size_bytes": 2958
+    },
+    "site/data/concepts/koala.webp": {
+      "sha256": "bdd1ef9ea817a6c40c43ef980b687cde37a931c378c7245e1fe60fcdadd1e6b4",
+      "size_bytes": 1624
+    },
+    "site/data/concepts/lectern.webp": {
+      "sha256": "409a60052af8b35b4c13c68e186acf962a51fb25db49ba78b3e9d786d45622cc",
+      "size_bytes": 1494
+    },
+    "site/data/concepts/limousine.webp": {
+      "sha256": "99a34909951f687629de0567608276f9536b32e64eeb6000ef6c11f2a288ed60",
+      "size_bytes": 1554
+    },
+    "site/data/concepts/lion.webp": {
+      "sha256": "e619066782a91a273a07283129032391cb6a269bd7edbd2db3ef5a4ea27993ab",
+      "size_bytes": 2716
+    },
+    "site/data/concepts/mailbox.webp": {
+      "sha256": "c1d2e85dceb0b4412b28b1126273ce2b7da8953dec3aa957ddef88c536ae3579",
+      "size_bytes": 882
+    },
+    "site/data/concepts/man.webp": {
+      "sha256": "31d241b9a122d4a187ad203457846edb907ca52e2079d99c7c5541b4533e6707",
+      "size_bytes": 1228
+    },
+    "site/data/concepts/mask.webp": {
+      "sha256": "38ef82d383e5057ee502ee2309f406736e8d09032b721db25a6096b5d4cbab96",
+      "size_bytes": 2244
+    },
+    "site/data/concepts/mirror.webp": {
+      "sha256": "fe55734cfafbe6ed307d5e569e40b31ff86ff46277c3c9aac1cc0556012eff98",
+      "size_bytes": 872
+    },
+    "site/data/concepts/missile.webp": {
+      "sha256": "01b4dd355d56641e6c04fe1c15b6decb0165ac73d9008248e92dc3847b193569",
+      "size_bytes": 1788
+    },
+    "site/data/concepts/mustache.webp": {
+      "sha256": "d15cd974bc1d2f651acc65a5dbeedf03517bb9ab5ee4bafc67fa25b4533bac88",
+      "size_bytes": 1854
+    },
+    "site/data/concepts/nose.webp": {
+      "sha256": "4a7965afcf2e7675baf5f4a7c4ec5de4de35a94e65bfbb3255364ae4fda3539f",
+      "size_bytes": 600
+    },
+    "site/data/concepts/overalls.webp": {
+      "sha256": "c60633ac581e4c607f85f1e064d552cd08619ec712ceff04379643492cb5e4ac",
+      "size_bytes": 2208
+    },
+    "site/data/concepts/parsley.webp": {
+      "sha256": "4a81425636eda8fb9585939ae71de362d4a941fd111f3f37bffdc1148872df12",
+      "size_bytes": 2868
+    },
+    "site/data/concepts/penguin.webp": {
+      "sha256": "9bc286fa5274b2e8525f19a2415c7cace37b3794a003f2af8258f6929675e438",
+      "size_bytes": 2134
+    },
+    "site/data/concepts/phone.webp": {
+      "sha256": "8e658ec0d7f5da7644cda31dc873c117dd97439cd330baa013d9637a25e6f350",
+      "size_bytes": 922
+    },
+    "site/data/concepts/pistachio.webp": {
+      "sha256": "c37f409af56ac254968f5df3b54c86f286a28bb743d2114b9f2fbfff3a2056f5",
+      "size_bytes": 2660
+    },
+    "site/data/concepts/possum.webp": {
+      "sha256": "bb25116ea477de16c1fcf4496ade56f3eb734148141652396d5587de9219bd5b",
+      "size_bytes": 1314
+    },
+    "site/data/concepts/rat.webp": {
+      "sha256": "e9c3aeb346787cc60557959fc41aac0dc8f09b92d25712bf411d30466b674d13",
+      "size_bytes": 1362
+    },
+    "site/data/concepts/ready_meal.webp": {
+      "sha256": "191b7d91a400f98498211f60271d5550e7534ab9e4f4c3a20d5cda71d7fefb82",
+      "size_bytes": 2008
+    },
+    "site/data/concepts/rhinoceros.webp": {
+      "sha256": "9359fa722938d123373ebd2d8a1133f37ef58f0d832fe86d7d5b83a5c2ec7cbd",
+      "size_bytes": 2114
+    },
+    "site/data/concepts/rifle.webp": {
+      "sha256": "787554f3f9f68167742e8eb0988528db3efcfe73114d880b0e53b127172c4293",
+      "size_bytes": 2760
+    },
+    "site/data/concepts/road_sign.webp": {
+      "sha256": "bf1292f066bbba94588cd9f187ad7d192cab33401a0cd305ae3c0fe51c8ce5ac",
+      "size_bytes": 1704
+    },
+    "site/data/concepts/robot.webp": {
+      "sha256": "ce78d935b92e7a388ce387d2512fd5191d5df263fd92106514f510904a2673f0",
+      "size_bytes": 2278
+    },
+    "site/data/concepts/rug.webp": {
+      "sha256": "ae78341caa4d99323498bcf453f85b91f9d0d74391dbb4fff94d6473252213e3",
+      "size_bytes": 2702
+    },
+    "site/data/concepts/scanner.webp": {
+      "sha256": "d903216f9a99a3fcb5444bbc69d7b3e87cf9b954935398d5e60c75c940217814",
+      "size_bytes": 1160
+    },
+    "site/data/concepts/scarecrow.webp": {
+      "sha256": "1ca48266550a3b0cd8274e296faaa323b731bba91aaf405c128fc9bc7f4666a0",
+      "size_bytes": 3302
+    },
+    "site/data/concepts/scoreboard.webp": {
+      "sha256": "91012d00fec9c6bf142a2fca271cfbc123dd33e530d3814d43e8fdc46d2f5c48",
+      "size_bytes": 1340
+    },
+    "site/data/concepts/scorpion.webp": {
+      "sha256": "127976e6de481a82e22fccde406d343cc82dd497f20a2b1a12396316e29350a6",
+      "size_bytes": 2130
+    },
+    "site/data/concepts/seagull.webp": {
+      "sha256": "e74dcdca49f3f04c10f17d225fb6d2d8eb512e7da07fea985a8b99acd96f387e",
+      "size_bytes": 872
+    },
+    "site/data/concepts/sewing_kit.webp": {
+      "sha256": "54897248f28c9ccaf4006c12c5ae3e93bc7ca9b5136fa6a5492aaed3f43c8f57",
+      "size_bytes": 2726
+    },
+    "site/data/concepts/shorts.webp": {
+      "sha256": "be82ae95b9d954e3227e7d9653855583973525152878282567378a45870230a0",
+      "size_bytes": 1906
+    },
+    "site/data/concepts/sink.webp": {
+      "sha256": "295f371e264e253dff75ef94fba4fdae866ae0bb26e7185258f3cdb2cdfe6bf8",
+      "size_bytes": 950
+    },
+    "site/data/concepts/skunk.webp": {
+      "sha256": "47d406e9a847731c234c2b3f2147c5622dc9e1ff3e0ec8d7de09682b03ad11fe",
+      "size_bytes": 1982
+    },
+    "site/data/concepts/sloth.webp": {
+      "sha256": "f3dc823edd22e1a1fb787b52a86838397ac84421ad60b8c5d814b20e255e0b3a",
+      "size_bytes": 3142
+    },
+    "site/data/concepts/snake.webp": {
+      "sha256": "460f489d7d4c8eace7a2ce9d832bbb021fd3bf5699d188e0fe4fe23dfc186e47",
+      "size_bytes": 1868
+    },
+    "site/data/concepts/spout.webp": {
+      "sha256": "2c2b26f59c6bc7be9467c7f01f07c7f164554f7a3d54b6bca695baa425da3f01",
+      "size_bytes": 1312
+    },
+    "site/data/concepts/stair.webp": {
+      "sha256": "a44776be33b114969444da5624ec6251345f523b1d0bd7f7a9efc8683c6f8aab",
+      "size_bytes": 1646
+    },
+    "site/data/concepts/submarine.webp": {
+      "sha256": "bc64f40e1917eb8d1897a1c70af6c9bcc114ea9d2dec0c3c34c75eb9ce9ef896",
+      "size_bytes": 1402
+    },
+    "site/data/concepts/suspenders.webp": {
+      "sha256": "e0427ba936607962ffae0a99921829d0fb80bb2dbf1caad6ea59130935ba61c4",
+      "size_bytes": 1914
+    },
+    "site/data/concepts/tag.webp": {
+      "sha256": "06a0ee8462ddd8429106ceb9d22c03a62945114c761531cdf2d486dc31071901",
+      "size_bytes": 1366
+    },
+    "site/data/concepts/television.webp": {
+      "sha256": "ccd4b124f1aef4a073c0354bfd7936ca7509cecc0f9d045fc586df183f062820",
+      "size_bytes": 994
+    },
+    "site/data/concepts/thermos.webp": {
+      "sha256": "63437c5523f7e5f145887d32e44e6c8e4e421451eb41e569a2558678d04822b8",
+      "size_bytes": 1242
+    },
+    "site/data/concepts/thermostat.webp": {
+      "sha256": "981a9cfb37ca483587588b2aab67eb7faa394b2d9c2763be8a9d334831a36e01",
+      "size_bytes": 710
+    },
+    "site/data/concepts/tiger.webp": {
+      "sha256": "698397b0492182d464d042ad27929f7d78051bbc4c93fc28297d59134b8d07a9",
+      "size_bytes": 2062
+    },
+    "site/data/concepts/toilet.webp": {
+      "sha256": "88ea845e600af832aec2cd71a487a9b47f95af407b991e56db5293192562f8a0",
+      "size_bytes": 1028
+    },
+    "site/data/concepts/tongs.webp": {
+      "sha256": "34c36ae6f62e15e0b1125a81108de82f2015c9c86f7c84e4a8399b642e8316d0",
+      "size_bytes": 1420
+    },
+    "site/data/concepts/towel_rack.webp": {
+      "sha256": "cfe7c6163d3ec949928f4de1c2fed0fe22a0923cb93ed526a20a8a68fc764dad",
+      "size_bytes": 1490
+    },
+    "site/data/concepts/umbrella.webp": {
+      "sha256": "be06d9a54ba480a263bb258101b50cef9e1d5a5f7567c42e0bf11e53983e3082",
+      "size_bytes": 1424
+    },
+    "site/data/concepts/undershirt.webp": {
+      "sha256": "06302e6fccd0b4872a1d6fa52076c4b552e4620e01d4da534aba61a3ad18153c",
+      "size_bytes": 1482
+    },
+    "site/data/concepts/uniform.webp": {
+      "sha256": "9d68e162ab3c588cf68be743ba54b5f143734bf639b00497ccdddd27bf0149c1",
+      "size_bytes": 1322
+    },
+    "site/data/concepts/walker1.webp": {
+      "sha256": "9e46d213ccf87b5d399c603c539d8247911b0fa61f3c3ff6383d0ac332e7fa6a",
+      "size_bytes": 2174
+    },
+    "site/data/concepts/wallet.webp": {
+      "sha256": "070749b57c73eba7fd832d29a4465f5a32ea4cfabeade91b77967e4d84d62c51",
+      "size_bytes": 1606
+    },
+    "site/data/concepts/weasel.webp": {
+      "sha256": "4858ff8d0402e10bdd53421552bf98c1a72216ce79b9ba95a5e4fdb824cf133b",
+      "size_bytes": 2618
+    },
+    "site/data/concepts/whiteboard.webp": {
+      "sha256": "bf576670db8e1f2167c9d123befc697789565a4544a038c3726e383c80aaf2d1",
+      "size_bytes": 610
+    },
+    "site/data/concepts/wig.webp": {
+      "sha256": "274657a7a3b5f16c2b3bc31fd42c9af0cd7ee195fc074200d62b3305d6a2e890",
+      "size_bytes": 2450
+    },
+    "site/data/concepts/windowsill.webp": {
+      "sha256": "6763cb72e05fa2421684538002039ebffe146a5e1e50ce3cdf1b6a9dfae5044e",
+      "size_bytes": 1516
+    },
+    "site/data/concepts/woman.webp": {
+      "sha256": "71df81fd01708cb79d2060bd94fa9743e8f2f7f43d5f64114e4de035319b6511",
+      "size_bytes": 1928
+    },
+    "site/data/index.json": {
+      "sha256": "b3a3ae0cbbbf19f6af3b6888a72f6ee40737a2758a1c257531c1e11da0032c54",
+      "size_bytes": 51014
+    },
+    "site/data/open/aircraft_carrier-292a6737.webp": {
+      "sha256": "eb8523f3bc0e9156aa5bf4db69d6cc8853d9a700d01e7a54f8b8e3d0d281254a",
+      "size_bytes": 2458
+    },
+    "site/data/open/aircraft_carrier-9d8a0f0c.webp": {
+      "sha256": "b71d257bfd03078b59845239ff1365cfa1f6f2fa1a684afdaa891f66971b7064",
+      "size_bytes": 1980
+    },
+    "site/data/open/altar-8bf60cef.webp": {
+      "sha256": "1e2f2a528b547068f9dae4a9770b1c78cfa4331b4d45a762a49c025fdc46dabf",
+      "size_bytes": 1526
+    },
+    "site/data/open/anchor-1cf84e4d.webp": {
+      "sha256": "dd205ded612c27ba8d8e8ce98137a98c2d324043db3511ad350c0a4bcda01aa8",
+      "size_bytes": 1726
+    },
+    "site/data/open/anchor-4eae8ec9.webp": {
+      "sha256": "8ad71f5c6d24f0ab9a0f931841869bb328fd0c06e1e70181fd72cc32236810b3",
+      "size_bytes": 3196
+    },
+    "site/data/open/anklet-cda45b04.webp": {
+      "sha256": "65f6016cd31fe40e449644191410c78fc57e595563900b89bbebccc2e7199b33",
+      "size_bytes": 1206
+    },
+    "site/data/open/anteater-3b4d5dc4.webp": {
+      "sha256": "c6964dc71ab90c659412007eefd1cf1fa4343629039038bb84fda2a112b2563f",
+      "size_bytes": 2426
+    },
+    "site/data/open/anvil-46e43515.webp": {
+      "sha256": "ef4fd4f1977a85e88c07a334eef199563c9e5c15ad81a73c5e84e2e1329e6f2b",
+      "size_bytes": 2192
+    },
+    "site/data/open/applesauce-32a706cb.webp": {
+      "sha256": "dfbd1e9d3d66ee04e489de378ee455f0d585d3f4bbb08f0ae8be54156ea458ea",
+      "size_bytes": 1068
+    },
+    "site/data/open/bear-69ae5eed.webp": {
+      "sha256": "73d5b0b97f406d2bbbcd6a7366ad160223881f09c58990d98d437f6af7110a4d",
+      "size_bytes": 1990
+    },
+    "site/data/open/bear-cbe83dd5.webp": {
+      "sha256": "a1fbc4a681d746eaed770587b4084d1151f89da1ac28bc1523e7f47029c24e86",
+      "size_bytes": 2594
+    },
+    "site/data/open/beaver-c1b25009.webp": {
+      "sha256": "19bd0d172066d604c6ae49b2ea7b676e4b71587516ad6873dff8a397b2bac1fe",
+      "size_bytes": 3652
+    },
+    "site/data/open/binoculars-46a06b69.webp": {
+      "sha256": "f9b6b84d81038425a6b23b0ed165e40a7ebf4440079ddda8214e800d2ade050c",
+      "size_bytes": 3368
+    },
+    "site/data/open/birdcage-1fbbe116.webp": {
+      "sha256": "06648f89ec94be62ab76a4da3536c6e96b51d0d65e7640f266cb36f71c52aef5",
+      "size_bytes": 3180
+    },
+    "site/data/open/blender-437ea579.webp": {
+      "sha256": "a18ad5693b77acf01dda77d3af422637d49c1af8da350c5bba668cd39846f9dd",
+      "size_bytes": 1154
+    },
+    "site/data/open/blind-cb96dc2a.webp": {
+      "sha256": "18fc1dea59bfc2c6e899eeaaf38da50774114ada1334289f517425f0b728fc79",
+      "size_bytes": 2236
+    },
+    "site/data/open/boar-07383d6c.webp": {
+      "sha256": "57cd4e774e4ebc13a8936d1f50a94752751c04c235bbb6c8b3806a3f5c7392e6",
+      "size_bytes": 3250
+    },
+    "site/data/open/boar-e6df30f6.webp": {
+      "sha256": "dcd21d031c556da4723ea4d223800fe885c016405841a1f54f939b53d198a4e0",
+      "size_bytes": 3584
+    },
+    "site/data/open/boat-238398bb.webp": {
+      "sha256": "f1bb9c2514ba534b32daa728c6ba14437b392cb548049ef70dc004780bf6fb79",
+      "size_bytes": 2250
+    },
+    "site/data/open/boat-ca3a8523.webp": {
+      "sha256": "979569ea64bdf1f577c9d1385eaa2fef6be92a218d089fc7ff7ab3bf4540cae7",
+      "size_bytes": 2208
+    },
+    "site/data/open/book-ea1789e0.webp": {
+      "sha256": "8f2c1f7515ac90b27fb215c1720ff5e6b7f3454b2593d8b102a6f4fe11e70324",
+      "size_bytes": 2622
+    },
+    "site/data/open/boot-3e1a84af.webp": {
+      "sha256": "a96d7cc123a0e90470f6f8d7a1b82da5274a2926ea368a411b4a2afeb972361d",
+      "size_bytes": 2458
+    },
+    "site/data/open/box-6e0afa33.webp": {
+      "sha256": "5eda3ac02ad7c6af076ba7428697dbebae98634798b492f0798d00fce480671f",
+      "size_bytes": 1662
+    },
+    "site/data/open/boy-3e6d3fdf.webp": {
+      "sha256": "2aeeebd215d748a6bf3cd72f24c9651f84128559dadda50fd365859cf877980f",
+      "size_bytes": 2430
+    },
+    "site/data/open/broom-91a93934.webp": {
+      "sha256": "cbc7a4be27fcc780d13e969b69e7bf7aa78b7446d41073d379437c4b1ade0ff4",
+      "size_bytes": 860
+    },
+    "site/data/open/bunkbed-c433b58e.webp": {
+      "sha256": "e663d3b9434d21e5fcde53d6f0ecd86e08e0b771e893c456ae0a7ce89302164c",
+      "size_bytes": 2900
+    },
+    "site/data/open/burner-4702a8d3.webp": {
+      "sha256": "ea291e5f3605b3f7126f9880629b95d7a5b11a07d1f631fe213c1d3a4164d4b7",
+      "size_bytes": 1476
+    },
+    "site/data/open/camera2-ead5d047.webp": {
+      "sha256": "852f4632f75b84cb7b884457ec6a4639d1b6e9c0772a30c3065ac8a93b301c45",
+      "size_bytes": 1558
+    },
+    "site/data/open/candelabra-5d8b5536.webp": {
+      "sha256": "35028e48771a6800806b374322208f90d4d18cf1092df03134055bc9aa0d0247",
+      "size_bytes": 2006
+    },
+    "site/data/open/canoe-424d7c23.webp": {
+      "sha256": "4f17ad7a2ea3d4b2a2fcf6f26e39ff067b76358ff9bebc1ce156ac6d9f0bf7b2",
+      "size_bytes": 916
+    },
+    "site/data/open/chair-b7ee071c.webp": {
+      "sha256": "0551b2440f93643d9765aaae5e5fcc236d71d8b0c383e61d2587c159060ea0d3",
+      "size_bytes": 1124
+    },
+    "site/data/open/chalice-27fcd3a8.webp": {
+      "sha256": "0ff0c904b621416e787d594141953ac621aad93805299281f03bafd3384ab1ce",
+      "size_bytes": 1450
+    },
+    "site/data/open/chalkboard-c031a5ca.webp": {
+      "sha256": "e82d036a601acc5d7b34a7be3bc2ba762bd51065848d77277c91955033633e9f",
+      "size_bytes": 1638
+    },
+    "site/data/open/chess_piece-534a9032.webp": {
+      "sha256": "4ff587182f2d6539256381955b17ae3569cebdc26889eb6102994937c1290156",
+      "size_bytes": 2050
+    },
+    "site/data/open/chipmunk-1fa651ed.webp": {
+      "sha256": "7150346455ffff191efb96df0a2f6d26be9c2b90a6c6da5040c286df693e6471",
+      "size_bytes": 2974
+    },
+    "site/data/open/computer_screen-ffe1fe76.webp": {
+      "sha256": "824e7c8aff80d6e464388a5832409b4cd11c656653fe08ea805ba2e1cfdaaa64",
+      "size_bytes": 1286
+    },
+    "site/data/open/confetti-31a7ec04.webp": {
+      "sha256": "81f5732c27deadf75be07e1f1400a16b95e451504ef1f1315c04280c97701217",
+      "size_bytes": 3466
+    },
+    "site/data/open/cow-92b6536a.webp": {
+      "sha256": "06692df9967c82a187aa781ef79c8d3d1efe6087f8bcc0545790c9244c7f6ee0",
+      "size_bytes": 2026
+    },
+    "site/data/open/cufflink-1ba0780e.webp": {
+      "sha256": "c75f790b0c210f294415ac9abe61845c297f93923f199daf8058dc04f3c71322",
+      "size_bytes": 844
+    },
+    "site/data/open/dishwasher-99c0feb1.webp": {
+      "sha256": "c0bb3ffe69026c0fee365fd67fd847c3bb4d9a361b2404760fffc4fe173ccac1",
+      "size_bytes": 2986
+    },
+    "site/data/open/doll-53f831a3.webp": {
+      "sha256": "9781b421534756001baa2eb4686da4c7a9246edc91fb0a48627fee38a5a953a2",
+      "size_bytes": 2012
+    },
+    "site/data/open/dollhouse-59e666e5.webp": {
+      "sha256": "7f132f8f3b3550f7be578401996e12eb88f61eecf5baf188725072bbdd82ee2e",
+      "size_bytes": 3324
+    },
+    "site/data/open/dolphin-4d63b44b.webp": {
+      "sha256": "ab58a9824bdbf4eeaf35b950277ae832305ff257e7d9b48bbbbba6fa6ebce549",
+      "size_bytes": 2400
+    },
+    "site/data/open/donkey-f8abf730.webp": {
+      "sha256": "5032a22a5305717cf9f4c3bf36e327043741563152611c3a3f731f43e96652f1",
+      "size_bytes": 2168
+    },
+    "site/data/open/donut-c79eda5b.webp": {
+      "sha256": "0396776816ad3430bff884e8dd9eeeee02de9752342a4a6eadc860ffe7bf3253",
+      "size_bytes": 2234
+    },
+    "site/data/open/doormat-016603e6.webp": {
+      "sha256": "d7077828cf2891bfe1fa6ed62cc249882d4784d38bfc77fce12fd30253a8eafc",
+      "size_bytes": 1240
+    },
+    "site/data/open/easel-a8a5015b.webp": {
+      "sha256": "697a0dcb13d5d154ea7900df3c800fa897f273bceb492863c6d1aa5da7a7244a",
+      "size_bytes": 1046
+    },
+    "site/data/open/fence-715c0970.webp": {
+      "sha256": "206719ad7db3efd67f645d435b19257d0c00931186c6815ee3bc0516fc21516f",
+      "size_bytes": 1590
+    },
+    "site/data/open/filing_cabinet-48889a59.webp": {
+      "sha256": "5873fe3591c7eff3d60ba49dedf430fa6d0d1f78cb7a2ec5ba8e26eb8404b909",
+      "size_bytes": 980
+    },
+    "site/data/open/game-8aa2cca6.webp": {
+      "sha256": "71a9478f234846970d54a5f5cd44dc99398a93c57c393b60057580c5db9a56d4",
+      "size_bytes": 2152
+    },
+    "site/data/open/gearshift-cf4fbb21.webp": {
+      "sha256": "eb71f8b3742609884011a2acbbda0f40f5f57be51ab06fedadd6964ea4451f26",
+      "size_bytes": 1276
+    },
+    "site/data/open/girl-ddedb833.webp": {
+      "sha256": "5f1da5e198262059889109bb442d9d16739271c54343f4bb67723c21d9afbdee",
+      "size_bytes": 1924
+    },
+    "site/data/open/go-kart-7fb2fbb8.webp": {
+      "sha256": "0b28e12cba8e914ff8cdf856844b0e66de30684d0fc4122d13ef4cda03f1a3f1",
+      "size_bytes": 2140
+    },
+    "site/data/open/gondola-39389f22.webp": {
+      "sha256": "602d223fe9e683ca8de160007d6aabe5a23af7cd445da2d528f01ca70c63f514",
+      "size_bytes": 2952
+    },
+    "site/data/open/groundhog-81d5c7c2.webp": {
+      "sha256": "541b2596bc4cc76f248b41a3e207888d7b2395bc26ad5f2c823ee107e0437b8d",
+      "size_bytes": 3440
+    },
+    "site/data/open/guardrail-d2a16974.webp": {
+      "sha256": "0d2d07c12810ee2cd8bdc4cc779432cee03d6bd0a3af6bf7af79579f7adbc09d",
+      "size_bytes": 2458
+    },
+    "site/data/open/guillotine-8b9dc36f.webp": {
+      "sha256": "860891540559f93ae617612b230d8d6a9ca8422ce68c654431fb8da88ff558ee",
+      "size_bytes": 2016
+    },
+    "site/data/open/hammock-23ed1cb2.webp": {
+      "sha256": "cbb5b0f497c13ff42aca43e250633ffc0a5e730046b977a6287ddc990e544aba",
+      "size_bytes": 2480
+    },
+    "site/data/open/hamster-ffa445be.webp": {
+      "sha256": "64cb0f9ea602e4cd8fcde6f5a0e66b0bb90dc625f9c7087ac0c49604d8c0abb9",
+      "size_bytes": 2112
+    },
+    "site/data/open/hippopotamus-3e0bd249.webp": {
+      "sha256": "406ed3405d6fd11db3584e75b354922007bb4c950ccc271312de71df128a5400",
+      "size_bytes": 1750
+    },
+    "site/data/open/hippopotamus-f57d0475.webp": {
+      "sha256": "e637dd8c8b7d3b6e5fc886152d5663470abebb3c2ef1da2c4ffaf71d841edaab",
+      "size_bytes": 1732
+    },
+    "site/data/open/hood-40079aef.webp": {
+      "sha256": "99a6a1e735fece81d4df07fe3f5b639c0dd34eb564374a7ef12e3597b4c37dd3",
+      "size_bytes": 1686
+    },
+    "site/data/open/hula_hoop-48e35423.webp": {
+      "sha256": "f2c7f66c89deb17a60c673c5c8f7c24500286e305cc6576cea288fe5227ac611",
+      "size_bytes": 1612
+    },
+    "site/data/open/kangaroo-1234aa60.webp": {
+      "sha256": "11913905f77f40020201e1d4c53dafc68232b37c7a2c0fb73e7f011014dd06d0",
+      "size_bytes": 3398
+    },
+    "site/data/open/kangaroo-155c4698.webp": {
+      "sha256": "246f43f576573932c514a381db2376822d4983f32e8315b73b3588fa84ffb031",
+      "size_bytes": 2100
+    },
+    "site/data/open/knee-83461894.webp": {
+      "sha256": "02a21c8efd95a4366217addcb697d9ba4099401af6d738cd72cca4015c83e417",
+      "size_bytes": 1028
+    },
+    "site/data/open/knee-cf6447f4.webp": {
+      "sha256": "245d377cf4dc9c3a8166536693e151467cb9c781c818ece46abbb653233adaff",
+      "size_bytes": 662
+    },
+    "site/data/open/koala-5ed94c0b.webp": {
+      "sha256": "2e33dbcc2fd4e5b978d587db6a2d15cdfca3897b49ba09458180ede8b1eab87f",
+      "size_bytes": 4342
+    },
+    "site/data/open/lawnmower-44c64193.webp": {
+      "sha256": "f222ea7a161344be611cf969d0811f2a1d9d105393e617cb7199c30157c8ffc5",
+      "size_bytes": 2576
+    },
+    "site/data/open/leopard-0af97143.webp": {
+      "sha256": "97bb76a57fb8920f2b905b57795ad27d0d799aebc1024e7752251192f7adf78c",
+      "size_bytes": 3116
+    },
+    "site/data/open/lion-781aea06.webp": {
+      "sha256": "c9975393a04aca3e61b15599bd24448f1851b42c5c3fd8697323ad2d522a00ae",
+      "size_bytes": 2520
+    },
+    "site/data/open/locker-5c507076.webp": {
+      "sha256": "2ba01cb72d42b1c7a67a1e1dc9f805494b6d26e7c31491d8d1bc21c251fc4808",
+      "size_bytes": 1842
+    },
+    "site/data/open/manatee-5801e688.webp": {
+      "sha256": "ee26bcbdf0bcecec1cdb8dce3e608e3d2474d061958c7c8621ce7c7daf5ec579",
+      "size_bytes": 962
+    },
+    "site/data/open/map-4b121135.webp": {
+      "sha256": "f3024315b757676b8483cec6eebcd8019cf0876a8e97c0e727d5c5d3deec34c2",
+      "size_bytes": 1770
+    },
+    "site/data/open/mascara-8dfc8e73.webp": {
+      "sha256": "71f068552c611185e8279e43078c34aaf7fa485ea6beaf599cb5ba1133b6c6a0",
+      "size_bytes": 1308
+    },
+    "site/data/open/mask-766a6416.webp": {
+      "sha256": "c68eb88644e2f8813cdcb9ad73b0557b194fb40fb6584933fb766cb37786ff61",
+      "size_bytes": 2084
+    },
+    "site/data/open/monkey-56e7a65a.webp": {
+      "sha256": "57b4332c8937a4d7555270eb5102b5d147d5a59040665c84d91236ff6afcf08c",
+      "size_bytes": 2862
+    },
+    "site/data/open/monkey-5932950d.webp": {
+      "sha256": "1707d0ee752b7534c2567c26d7dd41d9fec514206b47eee30fdd592389632808",
+      "size_bytes": 1914
+    },
+    "site/data/open/mosquito_net-3655ea52.webp": {
+      "sha256": "c4b4dc0cb292642da5ab9754d51addb9038e8f44183c5067a6351276bc3572c3",
+      "size_bytes": 2080
+    },
+    "site/data/open/mosquito_net-715fe6dd.webp": {
+      "sha256": "c936187afa5fe21b8eaf430fbe0681d847f19b5f122fc3ebb04b24111ebf2331",
+      "size_bytes": 1768
+    },
+    "site/data/open/otter-c8fe0380.webp": {
+      "sha256": "de2453d014941430ba9ffd38ef34c42eb9285961e42f2e0e6c50b1684b8bb7bd",
+      "size_bytes": 2542
+    },
+    "site/data/open/panda-2375e22d.webp": {
+      "sha256": "6d97dd89b7910bbee8ece74e2cd449e4825cc3200b054f2858d872d56c5ac8d9",
+      "size_bytes": 3034
+    },
+    "site/data/open/panda-9028b1df.webp": {
+      "sha256": "1543df6544391873f410a6c4836e47fa7c8d3a965eed72e59af44f12b5f3f2e0",
+      "size_bytes": 2762
+    },
+    "site/data/open/panda-db2517ca.webp": {
+      "sha256": "0c3f1b6ea269b7a2f653dcd0ed98b42a34700974dc8e8c1532e91d33ddd825db",
+      "size_bytes": 3192
+    },
+    "site/data/open/pogo_stick-cff9cc25.webp": {
+      "sha256": "8670db80b57e4c4a7ca33fd073105e3fea65ed524036ba53d6ed745707ae8b5b",
+      "size_bytes": 1914
+    },
+    "site/data/open/projector-04ef665c.webp": {
+      "sha256": "a3576029b6cef383a1fcc9bbef23d256afd50287803974600a9945e87657103f",
+      "size_bytes": 862
+    },
+    "site/data/open/punching_bag-04693476.webp": {
+      "sha256": "4a5a970eea1934548e93dcf860dcdd8d918b51e49fee3f30e7c3f92cbcf62788",
+      "size_bytes": 1128
+    },
+    "site/data/open/rabbit-9288da0b.webp": {
+      "sha256": "7aaf6bb687a08f7aca6810e1a3e8ec8876a426465edb64620d7674deb2b297b0",
+      "size_bytes": 2804
+    },
+    "site/data/open/raccoon-be399f78.webp": {
+      "sha256": "3419d5cbc5a4912d861a92d6446081273c63473e7f1f0af027c7383035ecc017",
+      "size_bytes": 2714
+    },
+    "site/data/open/radiator-9b2b7481.webp": {
+      "sha256": "4951acb660ae8abb3dbb119906b8b9e0c33417c45a2226af31f7357046dae960",
+      "size_bytes": 1776
+    },
+    "site/data/open/raft-90b5cfa7.webp": {
+      "sha256": "b9b343a780d20d551f5f84b63dd38c581f39916dbe8e52c9a7808ffcfbd31e3f",
+      "size_bytes": 3402
+    },
+    "site/data/open/refrigerator-a612e2cc.webp": {
+      "sha256": "1175125fd463c9803d80cb1603f676c1bf8a03e480d51988cabefb9f0fd17f60",
+      "size_bytes": 798
+    },
+    "site/data/open/refrigerator-cb39b017.webp": {
+      "sha256": "981cfd94d4ab61ded68bcfc73a7b7147be4407865f4027303b9a35c5a2502757",
+      "size_bytes": 1904
+    },
+    "site/data/open/robot-316c18f4.webp": {
+      "sha256": "b12029c32982d57f281b45ae5eee74ebd3d24103a2d53ca542f4d5c8d198c25d",
+      "size_bytes": 1454
+    },
+    "site/data/open/scaffolding-2bc16267.webp": {
+      "sha256": "2c7383379c9277d89a35d7c13de54c19d4369d7a201061864f3ae544881615dd",
+      "size_bytes": 2484
+    },
+    "site/data/open/scarf-b2b058ee.webp": {
+      "sha256": "4d28edc9e7f89d3a17ad0a4b87cee56c6b010508abac65b31ae1cae8d5542e86",
+      "size_bytes": 4320
+    },
+    "site/data/open/scoreboard-713829a0.webp": {
+      "sha256": "bd9c54d703207ff47b9b6ebdd4cddf5190b2776c31524230e4e090ce8e0fee10",
+      "size_bytes": 3272
+    },
+    "site/data/open/scoreboard-c628c3be.webp": {
+      "sha256": "a67b631f2234b4d78f2434f7db91cfbd4945d3745605b399b311aa439e35b3c7",
+      "size_bytes": 2432
+    },
+    "site/data/open/sheep-a895b07f.webp": {
+      "sha256": "f4c4a80e4f7194a9273849fd5f6a7e7a96c9948814d9ed267fb2d719bd147f53",
+      "size_bytes": 2678
+    },
+    "site/data/open/shorts-f54794e1.webp": {
+      "sha256": "457d80f5b8ea0cf5a746e82b7a5804d5cb65e572d8dd04f0cad019dc19faa43a",
+      "size_bytes": 3528
+    },
+    "site/data/open/sink-da149f49.webp": {
+      "sha256": "2653d81e12240223ef5577f67b041494cdc7b02a5b02de4c7d93b418d58878fb",
+      "size_bytes": 1410
+    },
+    "site/data/open/skirt-46ec31ae.webp": {
+      "sha256": "f308691cf187163ab7f692470d896e9b7fa838419cb27aaaf878a9e60ae38d7f",
+      "size_bytes": 2268
+    },
+    "site/data/open/skunk-980e9abd.webp": {
+      "sha256": "003cc0ff17be3f8e58527074bde902d18edb555189d7829db5633dc126b1dc11",
+      "size_bytes": 3420
+    },
+    "site/data/open/sloth-c3c95c6c.webp": {
+      "sha256": "2388421013f39c3d4c55b7a97edfea124ca7e19f21b6065e791a3f22e7d73615",
+      "size_bytes": 3618
+    },
+    "site/data/open/snorkel-19bffb8d.webp": {
+      "sha256": "6ec8684bb65301015c8ee0d3423d291f791ee7cd8d67616ada7a50373044843e",
+      "size_bytes": 1654
+    },
+    "site/data/open/speedometer-c0985ca6.webp": {
+      "sha256": "f0e4162422ddd1afc857b639134983ab7132294b62d2ebb8ff4e191e31735b00",
+      "size_bytes": 2028
+    },
+    "site/data/open/squirrel-75a0b247.webp": {
+      "sha256": "8f8addf7f25b7e487cb740f7111a8e3c146f24abc233c967ef68996d52900775",
+      "size_bytes": 1818
+    },
+    "site/data/open/stair-a93e1e8f.webp": {
+      "sha256": "9f08b9bb7896d993a8c8b36d429b49b0b2c8bb52daa78ecf18bbb16d7a7fa708",
+      "size_bytes": 1090
+    },
+    "site/data/open/stopwatch-fa109886.webp": {
+      "sha256": "2f4b1f4a9aa0cb9162c237e41fab75a814fa07a664039c324f585cf3e8f75093",
+      "size_bytes": 2630
+    },
+    "site/data/open/streetlight-04aba33a.webp": {
+      "sha256": "302a78ff5bdea3975e22dcec4cbb5c1dc3f54950375f2d4b1c9ff90026924168",
+      "size_bytes": 1502
+    },
+    "site/data/open/subway-10b19f97.webp": {
+      "sha256": "f4c08fa209447316545c9a3b99fa84621fad1a529cf707866bf937f88567a3ba",
+      "size_bytes": 2072
+    },
+    "site/data/open/subway-68c29fc3.webp": {
+      "sha256": "8c0ae3b4c96eeac369ae7d8d3b6cba9b77d15e3bfad5e8bec6a1cb27685ac21b",
+      "size_bytes": 2422
+    },
+    "site/data/open/subway-848d2898.webp": {
+      "sha256": "7727b04a6fa8bff48f514b4fd3eb2f0a89ed5b33d00be7a6e145751bd8a97f51",
+      "size_bytes": 1812
+    },
+    "site/data/open/subway-d36c7a49.webp": {
+      "sha256": "e0eed15eeb91cc40aeb064e231b60b0812ea0b9bf8f2218bda6ca454bcda53c5",
+      "size_bytes": 2352
+    },
+    "site/data/open/suit-6e0466e6.webp": {
+      "sha256": "64c2d415c47cf3c7d23b6f3cd86043f6a7fdde6a62bd88bc4a4998138cd9a470",
+      "size_bytes": 1164
+    },
+    "site/data/open/sunroof-a385af14.webp": {
+      "sha256": "bbb599caf6ad5cb022394b04d11b40638f715a4ad955aa5764ee74de0332e609",
+      "size_bytes": 2108
+    },
+    "site/data/open/tent-d3019a63.webp": {
+      "sha256": "ce99eb5c2a0b63f5d16105ea5ee94bc812d652c84086e4e20381b5c896f0431c",
+      "size_bytes": 1704
+    },
+    "site/data/open/tongue-9ded505f.webp": {
+      "sha256": "8e866227d73832e7cd206546c8f6ac196229bf5ae33b5f0aae5e02570b74f2bf",
+      "size_bytes": 1366
+    },
+    "site/data/open/touchpad-a84ccbeb.webp": {
+      "sha256": "d5f8e570e81a6a2dd0e5e0a49582a7e9385741d8002fc865a79e188e9ba4d825",
+      "size_bytes": 1022
+    },
+    "site/data/open/tractor-8c630aa5.webp": {
+      "sha256": "3ce0573f5ff1adf5bd67486fa95e0c8b9697b2ff0a476a298048a025bc382ef9",
+      "size_bytes": 2534
+    },
+    "site/data/open/train-0699b9c5.webp": {
+      "sha256": "54a1b5d96e99d9a2f17a37f91931bbde6e5592bfa8fea659e968c451004a3dfc",
+      "size_bytes": 2982
+    },
+    "site/data/open/train-14ab635b.webp": {
+      "sha256": "a441f4d9e81fa3a546f9e1cdd8f01bbdadb1a38b797dc848b62d2e7d75051514",
+      "size_bytes": 2058
+    },
+    "site/data/open/trashcan-573ee27c.webp": {
+      "sha256": "5a36d07d60d03accff412498ca9332e910a796e29590fef0a80c99aa43f3c08f",
+      "size_bytes": 2114
+    },
+    "site/data/open/tuxedo-e1318f26.webp": {
+      "sha256": "e655d2620e034dc947bc3ada542bff8b8c3dd6709b1919359704d08df7d593ac",
+      "size_bytes": 850
+    },
+    "site/data/open/videocassette-b3c76d93.webp": {
+      "sha256": "b534972e72bcc37a6cbd694bd06e3cb0e6e655d456ea9f8456ae7a123bca2497",
+      "size_bytes": 1142
+    },
+    "site/data/open/walrus-be3eeda1.webp": {
+      "sha256": "7f0b59efa7c118a1c4ddcea23b062f3c24ba0f44356c6935eada36b0fbadefed",
+      "size_bytes": 1698
+    },
+    "site/data/open/warthog-05ebbb20.webp": {
+      "sha256": "7d8d21e01b1ae752e473af04364608b576d02b323b63a25894ee1fc8e2604464",
+      "size_bytes": 2492
+    },
+    "site/data/open/warthog-7a25ca3a.webp": {
+      "sha256": "8bf92b07c4362f9473acdf2b4c1b4911438ba6cf1410943dd9415620da054c41",
+      "size_bytes": 2924
+    },
+    "site/data/open/warthog-bc858e03.webp": {
+      "sha256": "43aa4c08b62e7cbb8b07475324c8c106233faed48c0bee411074786c28289e72",
+      "size_bytes": 2572
+    },
+    "site/data/open/washboard-0f18f8ff.webp": {
+      "sha256": "dba418b9b6bfd5bcfb080fc893bb1aceefa6627a3c7613f3b6596baf3234ca31",
+      "size_bytes": 1628
+    },
+    "site/data/open/weasel-63c9cb66.webp": {
+      "sha256": "0a76467ffa3aa0d07dc10ff4f729222daf776ab8aa62d4b81d5a617ccb8c2a65",
+      "size_bytes": 1888
+    },
+    "site/data/open/weasel-c97b1ef7.webp": {
+      "sha256": "2b2c973eaa6dcb9e366c8fa63fa24a5ac7eecd275364fe96974326266157cd17",
+      "size_bytes": 3432
+    },
+    "site/data/open/wig-164e4846.webp": {
+      "sha256": "4826e8ba92c38b2f30bf7e7ca27b429ebeaf49a337e858a4a2321e02c0a82d44",
+      "size_bytes": 1674
+    },
+    "site/data/open/wolf-80854c72.webp": {
+      "sha256": "1a2a6a476eee62981e7fbe59fd82884ea58ad5696d54e28438ab1283e0f5fe5e",
+      "size_bytes": 2512
+    },
+    "site/data/open/wolf-b6c61495.webp": {
+      "sha256": "6ffb96bf36931766c42dbd957aeed81b1fbf6740a0abaff4eda6620188adb17f",
+      "size_bytes": 2110
+    },
+    "site/data/sub-01/bg.webp": {
+      "sha256": "e9bac587ceaf219d330e9bf311916e9dd3f6a86ba8c4c95558592cf04abb1f4e",
+      "size_bytes": 939274
+    },
+    "site/data/sub-01/entry.json": {
+      "sha256": "d6e5987725541898ca65848782fcf7b12fb7cd02644275d79910c2d93ee51818",
+      "size_bytes": 91612
+    },
+    "site/data/sub-01/flat_bg.webp": {
+      "sha256": "98f7830339d450114a2b4cce0a0a6535bbdff958142872a9df60b1b110cd47d7",
+      "size_bytes": 37432
+    },
+    "site/data/sub-01/flat_labels_hand.png": {
+      "sha256": "aee5fd4dfc369ca5b31fb65f0fffe2e124185890e66c3048e4ce2284fd73fedf",
+      "size_bytes": 10509
+    },
+    "site/data/sub-01/flat_labels_rois.png": {
+      "sha256": "232e9b69ae497ecd1bd70b8b307beccb7d3c85e0babdfc794e96dea4974b4505",
+      "size_bytes": 12213
+    },
+    "site/data/sub-01/flat_labels_selected.png": {
+      "sha256": "cef56527a52858cfa03c6c6dad1e57292c291cfcca39616eb8c30942ff11caee",
+      "size_bytes": 8463
+    },
+    "site/data/sub-01/flat_lookup.webp": {
+      "sha256": "8ab8be658fc6d1624595b9f1491e38bbc3ab99e4eaef9f5eede068be79bdd0c1",
+      "size_bytes": 332868
+    },
+    "site/data/sub-01/labels_rois.png": {
+      "sha256": "2eae3c70dc4e83c8169f9dd2a6c7a240e7a886673a57fdf62576e600fd46c589",
+      "size_bytes": 5708
+    },
+    "site/data/sub-01/labels_selected.png": {
+      "sha256": "9fc6263d626105ab9e70a1a3adf8554290daa957de701d0d1f4ff6ae19dd13b1",
+      "size_bytes": 4351
+    },
+    "site/data/sub-01/lookup.webp": {
+      "sha256": "05388d1cfff1194becfb06395f7f49fffc750bb11c9b93d1f78205a24a6a4d5d",
+      "size_bytes": 40254
+    },
+    "site/data/sub-01/maps/altar_06s.webp": {
+      "sha256": "ac687051444ecde3dcbe35029b2ca4c6e92ec4765a84b616b114d034bb996162",
+      "size_bytes": 102374
+    },
+    "site/data/sub-01/maps/anchor_05s.webp": {
+      "sha256": "d6fadd7ad3f9900aec91cf7c903afd0959e1a1e36305a70852a833264ee4514b",
+      "size_bytes": 52854
+    },
+    "site/data/sub-01/maps/anklet_02s.webp": {
+      "sha256": "d069f4f2dc0eb43562e240b459c97dc8add199a1cfc5cf36d9e64a8e2d089838",
+      "size_bytes": 92320
+    },
+    "site/data/sub-01/maps/applesauce_02s.webp": {
+      "sha256": "03ee8512927f5156caf49975be3a36f05ea968e73f97ec9f6282b1b71bb00538",
+      "size_bytes": 104498
+    },
+    "site/data/sub-01/maps/baby_05s.webp": {
+      "sha256": "11637ec27b402aeef253c46256352b5918b3847831f30f67f8958b0e8153b038",
+      "size_bytes": 57264
+    },
+    "site/data/sub-01/maps/beaver_02s.webp": {
+      "sha256": "88a3ad0100ebf8c432296da7c477616440d2d869834200b4e356b59cb79455ad",
+      "size_bytes": 64062
+    },
+    "site/data/sub-01/maps/blender_06s.webp": {
+      "sha256": "12e4040cb4872f00e1b7456b628213c20e6657a51d1e27dc9d9aff8723c632f7",
+      "size_bytes": 95674
+    },
+    "site/data/sub-01/maps/boa_02s.webp": {
+      "sha256": "663f34862e3aa3e8891a2e99d015cfbdb61a9a55f601e69d32a7b80b37ee04bd",
+      "size_bytes": 62016
+    },
+    "site/data/sub-01/maps/boar_02s.webp": {
+      "sha256": "e9b6316a1d405a17147872e234c2129453f451652fe9eb229ebd937e0e1d3356",
+      "size_bytes": 68622
+    },
+    "site/data/sub-01/maps/boar_05s.webp": {
+      "sha256": "eca249542424a4e6f70f6c9efc512fdb33238ed8ad3449e29b70d10b53d5d1ad",
+      "size_bytes": 67218
+    },
+    "site/data/sub-01/maps/boot_02s.webp": {
+      "sha256": "cc2f358f7c342f426131ea1a55f52ace5f6b8ad5b05c428d201f92eedc9ababe",
+      "size_bytes": 70084
+    },
+    "site/data/sub-01/maps/boy_06s.webp": {
+      "sha256": "a4fd5227a4dd1e55e4b6dc07799e67d25178d650010de548b6c2811e1a534ed7",
+      "size_bytes": 71238
+    },
+    "site/data/sub-01/maps/bracket_03s.webp": {
+      "sha256": "042f5f26228ce56317cb3dea7c8bfe286b303f297fce6e451de0c227ecce7af2",
+      "size_bytes": 63868
+    },
+    "site/data/sub-01/maps/bunkbed_05s.webp": {
+      "sha256": "544d15e91e1e2c2c0c7df2b1aebec64575c08e9a759bd03ddc07224240d654ef",
+      "size_bytes": 62416
+    },
+    "site/data/sub-01/maps/burner_03s.webp": {
+      "sha256": "4602201609a60340a0ea7e9c2c2e41b2222f8ac2050b657fd89047598d5ba140",
+      "size_bytes": 53894
+    },
+    "site/data/sub-01/maps/canoe_05s.webp": {
+      "sha256": "1ad6533011a90885e9f6fe79f7a68582d1150778d05a05a030613a8515bb43c3",
+      "size_bytes": 52392
+    },
+    "site/data/sub-01/maps/canvas_05s.webp": {
+      "sha256": "cff3c3ece56ae7004cca8bda7df0500efbde54728e72fd2a2d819f90b6341c24",
+      "size_bytes": 84368
+    },
+    "site/data/sub-01/maps/cassette_03s.webp": {
+      "sha256": "60c96ee795c89a6d99a3335d70c48dbfbc2934ce617c9b9bfd691f6ab86fb4fd",
+      "size_bytes": 67792
+    },
+    "site/data/sub-01/maps/chalkboard_02s.webp": {
+      "sha256": "ed53bf1e5c3756d79ed3be55602dcf462d6c50d98fecc257fb2b533dbc2ef22e",
+      "size_bytes": 58090
+    },
+    "site/data/sub-01/maps/chess_piece_06s.webp": {
+      "sha256": "5da17e410acc4167e439cd320b61ad79dc8474b7fd7fc891c1fa8cb4d0bde356",
+      "size_bytes": 69478
+    },
+    "site/data/sub-01/maps/chicken_wire_02s.webp": {
+      "sha256": "f5a38dd181a2f776e549482607956b69e9b07185b0f19bb0371bcdfb4d450c31",
+      "size_bytes": 64824
+    },
+    "site/data/sub-01/maps/computer_screen_05s.webp": {
+      "sha256": "8609dfeb2228b9fa25e4e5b5fe74b158d7d05b97d7a8256d979aae78373adc4c",
+      "size_bytes": 90494
+    },
+    "site/data/sub-01/maps/corn_01s.webp": {
+      "sha256": "997d5de0637735f41d2556487c6460b898205aa40d1b60d59dbde9f8c06a7930",
+      "size_bytes": 111370
+    },
+    "site/data/sub-01/maps/coverall_05s.webp": {
+      "sha256": "81675b27f48c4047530eca0fd97add058e34f528d9ef5b2d7c7f8a965fab5c6c",
+      "size_bytes": 72950
+    },
+    "site/data/sub-01/maps/cow_04s.webp": {
+      "sha256": "3f02a070c0a73f0b43f5da744e324722c8882f088da35afc8d7a0ac8331a7ad0",
+      "size_bytes": 138864
+    },
+    "site/data/sub-01/maps/crutch_06s.webp": {
+      "sha256": "f5127531376e3b79683bfc097ee221cc2c30f143b996542d6476abec0056318d",
+      "size_bytes": 79206
+    },
+    "site/data/sub-01/maps/dishwasher_06s.webp": {
+      "sha256": "03e030f9c09bae7124215f51ad9914053b8c305766f65d112b354b38f7a46b45",
+      "size_bytes": 117422
+    },
+    "site/data/sub-01/maps/dog_05s.webp": {
+      "sha256": "28701b60e89a0b4c166e14a91e0ca7ea4e3ac9cfd00be34a2c8fe23abb936fe8",
+      "size_bytes": 69964
+    },
+    "site/data/sub-01/maps/doll_03s.webp": {
+      "sha256": "06f15ce421686c0c8e619f8a763885512a805342d265f622582bd45c8f157602",
+      "size_bytes": 139284
+    },
+    "site/data/sub-01/maps/easel_01b.webp": {
+      "sha256": "9428098d11110cb592202be30baad4915df34e2c7072be66d52901ed4a3f898a",
+      "size_bytes": 77304
+    },
+    "site/data/sub-01/maps/easel_04s.webp": {
+      "sha256": "e8b74e7cbbccb34914a7bead2e6fb54e1bcf59fb8a976fec7511e0fc57ff139f",
+      "size_bytes": 108386
+    },
+    "site/data/sub-01/maps/face_01b.webp": {
+      "sha256": "d5e83f5e51a1c2cb43e178460ab3c81e46e17ca7858bccdeb33e1fa6de73f609",
+      "size_bytes": 68602
+    },
+    "site/data/sub-01/maps/face_03s.webp": {
+      "sha256": "7d30bf2f885a2c44ac1cc570ec121959eb72170df30fdbde93468bde66484a28",
+      "size_bytes": 54324
+    },
+    "site/data/sub-01/maps/face_05s.webp": {
+      "sha256": "927e5c26051d34440aa9120aab5cdf19397c64a2fbfbd74929bafc6447184683",
+      "size_bytes": 66486
+    },
+    "site/data/sub-01/maps/fence_02s.webp": {
+      "sha256": "dd983918b3d41c96f77a01dd274c939c94baa382d7fbd6f12c5b8d36851195c5",
+      "size_bytes": 55180
+    },
+    "site/data/sub-01/maps/ferret_03s.webp": {
+      "sha256": "b5d1c185704f40f120f39152c16c771c26aca6c311030cb1d0ada49167c146b8",
+      "size_bytes": 72518
+    },
+    "site/data/sub-01/maps/fig_05s.webp": {
+      "sha256": "a1428a703542e1f6c4f694c7a52e2a145993c5c437e737d88f4b393626373c0b",
+      "size_bytes": 112078
+    },
+    "site/data/sub-01/maps/game_05s.webp": {
+      "sha256": "6a6388be34da1ab3f8ffd0f48a77bf800a64d501d38af13d9b67c541433e649b",
+      "size_bytes": 92512
+    },
+    "site/data/sub-01/maps/gargoyle_03s.webp": {
+      "sha256": "7bcc0a46a2ee7de9dbb007ee958064e7653423dfe6cbc38f3e8e7f657d505d51",
+      "size_bytes": 53030
+    },
+    "site/data/sub-01/maps/girl_01b.webp": {
+      "sha256": "eec7e13b1ca9696632700df764af23e6919ef0bc16192130b627e3b588b1fe09",
+      "size_bytes": 85824
+    },
+    "site/data/sub-01/maps/girl_04s.webp": {
+      "sha256": "e75fc992e7ddd2938470a25b8fef714d8f9336b70c771e0c28309185a063b30c",
+      "size_bytes": 47264
+    },
+    "site/data/sub-01/maps/headlamp_02s.webp": {
+      "sha256": "6ec3d30afe32939d335ef72394f32d5a7dd7a793ab90d6a2e8984bfdc514a864",
+      "size_bytes": 72382
+    },
+    "site/data/sub-01/maps/hedge_02s.webp": {
+      "sha256": "a5cc7ec0c24da77c6a8322ab0dad0e15d4c9917cc2b9b3aaac37981529dbffe5",
+      "size_bytes": 56632
+    },
+    "site/data/sub-01/maps/hip_01b.webp": {
+      "sha256": "d958bee11b8327de9fab0ab7ce900b50e5d940f0c27c4d7f878f8612c49f81f1",
+      "size_bytes": 114894
+    },
+    "site/data/sub-01/maps/hip_02s.webp": {
+      "sha256": "2c4f1edc5386373a20028a9108738f4a21cf193b50f270a64b6f945da32a68fa",
+      "size_bytes": 110778
+    },
+    "site/data/sub-01/maps/hippopotamus_06s.webp": {
+      "sha256": "9d036acc838437ae2d1547f464fb01881da830d860561c30b28d31f435bd3819",
+      "size_bytes": 54380
+    },
+    "site/data/sub-01/maps/hood_05s.webp": {
+      "sha256": "67086c3ed9f610bb880098178b8fcddca120fe18e297e479794d1ee9329e7375",
+      "size_bytes": 73082
+    },
+    "site/data/sub-01/maps/joystick_04s.webp": {
+      "sha256": "0d9e4e88d557c6c26dffd7a81080dade3fc3434dbf9063a97150f6944dad033c",
+      "size_bytes": 148616
+    },
+    "site/data/sub-01/maps/kangaroo_05s.webp": {
+      "sha256": "4888499b001e2c9812067c80a3841a2bbbd04ac404c128acf7b9b1a481c22db3",
+      "size_bytes": 79522
+    },
+    "site/data/sub-01/maps/kangaroo_06n.webp": {
+      "sha256": "619aea5e046679e32510e2b708a3b456ebccb618aefbbb31000ef06ff73bbc62",
+      "size_bytes": 55204
+    },
+    "site/data/sub-01/maps/lawnmower_01b.webp": {
+      "sha256": "82f942cb4486acaf9eecc087cc1c64a5b1273cbb65f65bd487518ac4a172813f",
+      "size_bytes": 58832
+    },
+    "site/data/sub-01/maps/lectern_05s.webp": {
+      "sha256": "8461dc373892d67d0829843f33aa63b0df8141f316e1a429e409a9d39ed0e645",
+      "size_bytes": 98174
+    },
+    "site/data/sub-01/maps/lion_05s.webp": {
+      "sha256": "5f60d52e9b0f47c99bbdbb75d48be89c3955c77ec1a47438ca23edb5b51206e8",
+      "size_bytes": 59570
+    },
+    "site/data/sub-01/maps/lion_06s.webp": {
+      "sha256": "328cd5359b0e1fad720374a1537db6703f7158fe25dcdd555b8c968cee910984",
+      "size_bytes": 78244
+    },
+    "site/data/sub-01/maps/locker_05s.webp": {
+      "sha256": "2c5e655e3e45027df559eadda9ac8f05bc2fa8269c7e61d24fdc62d634e6b7db",
+      "size_bytes": 63340
+    },
+    "site/data/sub-01/maps/man_04s.webp": {
+      "sha256": "c325607303ded6f16fef0d78f6ed7b78c830a640866c31243d81bd5cc32b9da8",
+      "size_bytes": 40732
+    },
+    "site/data/sub-01/maps/map_05s.webp": {
+      "sha256": "5c86fc9b50f00b8a67fe6d2f5175e6870c1c14cf45c2cc5bc7ca4a31def00f2a",
+      "size_bytes": 98662
+    },
+    "site/data/sub-01/maps/mask_05s.webp": {
+      "sha256": "b5260ebc263897dc6ec0cbcdbf22bbe77dd563529fe11ce0ea84f8d2783a9ead",
+      "size_bytes": 91316
+    },
+    "site/data/sub-01/maps/missile_03s.webp": {
+      "sha256": "92dc95ab6ea063a6dd8f0b246167b7472792dbbb08ab3627dae519823a31d8fb",
+      "size_bytes": 41694
+    },
+    "site/data/sub-01/maps/mosquito_net_03s.webp": {
+      "sha256": "17525abef87eb2bc21c6d8d5b8e99e182a86ff19f187f66932deb8b48bfd4db4",
+      "size_bytes": 85042
+    },
+    "site/data/sub-01/maps/noise_ceiling.webp": {
+      "sha256": "ce4f7265424f1447ec331761bf4e05ab65a689e298bc8157f71c58d0c9ddb372",
+      "size_bytes": 92498
+    },
+    "site/data/sub-01/maps/odometer_01b.webp": {
+      "sha256": "42f811f44eaee341c470b5c60695277cb11b4b0f6c409ebc3d72d2e53d01cb8c",
+      "size_bytes": 99734
+    },
+    "site/data/sub-01/maps/overalls_01s.webp": {
+      "sha256": "8a7b94bc780fff46b2d0f0567cc9a303052b88534738f59e6bb3072a7b391b9b",
+      "size_bytes": 115004
+    },
+    "site/data/sub-01/maps/overalls_03s.webp": {
+      "sha256": "69eb9a81d7ca9b90b1c777426bf76ad2156c196f320ba1e79a7a982afba60506",
+      "size_bytes": 108604
+    },
+    "site/data/sub-01/maps/parsley_02n.webp": {
+      "sha256": "c6ae6db35c684d40d4b975adfc5370553c87b05711ead6e93ac4cd8a5395c6a8",
+      "size_bytes": 68484
+    },
+    "site/data/sub-01/maps/pogo_stick_03s.webp": {
+      "sha256": "8a1845068173d5232f99ff6508692de96fa700c4f2e2b0893f4906c48ff5a7f5",
+      "size_bytes": 77496
+    },
+    "site/data/sub-01/maps/praying_mantis_02s.webp": {
+      "sha256": "f7d7a45a1f575501b428978232d01a8a3e9fb13fefc98fee547cd6de4797449c",
+      "size_bytes": 56932
+    },
+    "site/data/sub-01/maps/punching_bag_01b.webp": {
+      "sha256": "16807e9a3cea33e343a5d655e1c33be44791be074cd8b3c6be317cdc9334c681",
+      "size_bytes": 97948
+    },
+    "site/data/sub-01/maps/rabbit_02s.webp": {
+      "sha256": "e610004e8d653b6c4f323a63d68dc0049a2eced73713326374165965615bd51f",
+      "size_bytes": 52884
+    },
+    "site/data/sub-01/maps/raccoon_02s.webp": {
+      "sha256": "7770b3d372331d217efc14b04b1c9939104edca4a7745d0d27a5ec77d2c5526f",
+      "size_bytes": 60126
+    },
+    "site/data/sub-01/maps/raft_01b.webp": {
+      "sha256": "5ce38f439f3602251ac6fd81b9d50a2a1b9df7076bc7cda93e2acf367027618f",
+      "size_bytes": 62162
+    },
+    "site/data/sub-01/maps/raft_02s.webp": {
+      "sha256": "ed6ae539db6f1c9b7f18785cbf5e909cf8ce75ba7f3e11893876b80b36842dc7",
+      "size_bytes": 57642
+    },
+    "site/data/sub-01/maps/railing_03s.webp": {
+      "sha256": "1f745d1cdc4edf55204d3b1a8e7a745733e1e865b28d0e4e074a4e8e9808feb0",
+      "size_bytes": 48588
+    },
+    "site/data/sub-01/maps/railing_05s.webp": {
+      "sha256": "04763a60e473cdcf833224fad0b9ac147ea115064d05a7a5d78935e42858e633",
+      "size_bytes": 52942
+    },
+    "site/data/sub-01/maps/rhinoceros_02s.webp": {
+      "sha256": "9d874d3cd3309da1cf70eefc3f655770ee470f21f38fd6421856122183db8901",
+      "size_bytes": 65512
+    },
+    "site/data/sub-01/maps/rifle_01s.webp": {
+      "sha256": "13c765c6eb03283842049501aafac52c3d8a9d3e31ff1e2faac11febec0cbdb4",
+      "size_bytes": 64386
+    },
+    "site/data/sub-01/maps/rug_02s.webp": {
+      "sha256": "4743fbdae1e52db137d31261b35edc61cf50afb1e0a25ea468eeec9cd9be8d95",
+      "size_bytes": 56906
+    },
+    "site/data/sub-01/maps/scaffolding_02s.webp": {
+      "sha256": "e2b007aea67c7c81ca55ad96de448024d1bb553b472697d0c1c5a37be1f1cbbf",
+      "size_bytes": 70222
+    },
+    "site/data/sub-01/maps/scarecrow_02s.webp": {
+      "sha256": "7e3c307eb642fbab2a57f9c45b55c14bba797bb95f3e90194fdbc21f6f4980b9",
+      "size_bytes": 79342
+    },
+    "site/data/sub-01/maps/sewing_kit_02s.webp": {
+      "sha256": "f834f669c8a6f1b86fa0487840c6386c54c0baa770fa485a06a9023fb1b0b816",
+      "size_bytes": 79928
+    },
+    "site/data/sub-01/maps/shower_cap_05s.webp": {
+      "sha256": "00bdbeab10ce145b2b1cadcbf63ab092296c5e396d808fdda968cdcf817ee331",
+      "size_bytes": 78802
+    },
+    "site/data/sub-01/maps/sink_05s.webp": {
+      "sha256": "b15faacd82f027bba0559b3e79ff49ec215936f3c9f37ff774142811a7d1d378",
+      "size_bytes": 57342
+    },
+    "site/data/sub-01/maps/skunk_02s.webp": {
+      "sha256": "36f6cd3f86aba9dc982e39acd53340bb9cede0c54e08affb068aab0082edb3cf",
+      "size_bytes": 66620
+    },
+    "site/data/sub-01/maps/skunk_06s.webp": {
+      "sha256": "ddcaa7822bba439de27be21a5355bedf44f31f3ac9fe4fa935f38380eb4f5184",
+      "size_bytes": 111150
+    },
+    "site/data/sub-01/maps/snorkel_05s.webp": {
+      "sha256": "05f025aff60e46c1ad61ce6290dc4f0080822e1c328210cf9a42105df456bd84",
+      "size_bytes": 61614
+    },
+    "site/data/sub-01/maps/spout_06s.webp": {
+      "sha256": "3ff0897c09412e47e737f9d98074103def89492be5016239d6853621c5c04aae",
+      "size_bytes": 107226
+    },
+    "site/data/sub-01/maps/squirrel_02s.webp": {
+      "sha256": "4b896ff1a6acfbe6ce3a3ed53fce574b7e6d047ec839c6a3282fc1361b8eaff9",
+      "size_bytes": 95842
+    },
+    "site/data/sub-01/maps/stair_01b.webp": {
+      "sha256": "2a94a57181582fd680b140766659826ca22522f0468d1fab76e3175f6a9d82b1",
+      "size_bytes": 59368
+    },
+    "site/data/sub-01/maps/stair_02s.webp": {
+      "sha256": "6074cc8c5d374cef468ea13335d9899af889e34e010f9f2d43a552cd7c7bf9a6",
+      "size_bytes": 50682
+    },
+    "site/data/sub-01/maps/stopwatch_01b.webp": {
+      "sha256": "14b39c4d5a58f2f9404c32d94d61be3d37a6aefd63b4f59098a85bfdcd32f519",
+      "size_bytes": 71366
+    },
+    "site/data/sub-01/maps/subway_01b.webp": {
+      "sha256": "7a3e71353c449c29b8380bb572560578d1ec23a9cf8c3760f38bf18f2d40a9b3",
+      "size_bytes": 65010
+    },
+    "site/data/sub-01/maps/subway_02s.webp": {
+      "sha256": "b7595640f9197968748f546f94060e1823c2c23b89cf073c1ed303d352780294",
+      "size_bytes": 85356
+    },
+    "site/data/sub-01/maps/subway_04s.webp": {
+      "sha256": "e4c9e9ff5e619726655a9f703623d0204bdf0b7d7e1d9c91a707104bbeb9a59e",
+      "size_bytes": 75852
+    },
+    "site/data/sub-01/maps/sweatsuit_05s.webp": {
+      "sha256": "669e2f6de34d2befe74e66c44be5641274289dc481d34f10b41c1eaafee3e217",
+      "size_bytes": 45368
+    },
+    "site/data/sub-01/maps/tiger_05s.webp": {
+      "sha256": "6b54a0688b309ab327a555b7fd4baa08abc7c35e7f21eac1ed995d09d5677f33",
+      "size_bytes": 64574
+    },
+    "site/data/sub-01/maps/toilet_06s.webp": {
+      "sha256": "248e6d0d4db2e7728e4088696dc73548d09c3ca4ff325cdf102f1bbb41a8527c",
+      "size_bytes": 96424
+    },
+    "site/data/sub-01/maps/train_02s.webp": {
+      "sha256": "e1c01e0469f1b3b24a89a021edb4fe4d868d588333bf9a374076cd8ab220319d",
+      "size_bytes": 83384
+    },
+    "site/data/sub-01/maps/trashcan_06s.webp": {
+      "sha256": "297f0217cff207a8dcb4a04a482a6ba3023bb3fb815f40aa39efb3a52d1ee436",
+      "size_bytes": 66828
+    },
+    "site/data/sub-01/maps/umbrella_05s.webp": {
+      "sha256": "b07a20125360148d3b8371c4f2e2eff149ab2ede7ecc5240d97cd20cf2388fc8",
+      "size_bytes": 59260
+    },
+    "site/data/sub-01/maps/undershirt_03s.webp": {
+      "sha256": "173d81d4798bdd4550c188054cfd1534e94316ec50a22c837547a9dcc5646b91",
+      "size_bytes": 100736
+    },
+    "site/data/sub-01/maps/undershirt_05s.webp": {
+      "sha256": "b22b637d96e5d1bcf7b053575ad5a4df031f3ddbe75392e1edcd270b4c9f7fdb",
+      "size_bytes": 72648
+    },
+    "site/data/sub-01/maps/uniform_02s.webp": {
+      "sha256": "d4420bdc95d9acd39ebeefc5f31bcd38d39074cbfdeb6e8a1bbc9d82c28d2ed8",
+      "size_bytes": 53050
+    },
+    "site/data/sub-01/maps/warthog_01b.webp": {
+      "sha256": "b4f8b9fffdc299c57495192c1127dadb0663f3174ab1855f19d6f2ce356c0f31",
+      "size_bytes": 55566
+    },
+    "site/data/sub-01/maps/washboard_02s.webp": {
+      "sha256": "208ae5c7dc506919dfe6c66355870750db7c6a95ac59e6934abc9427f1d661a6",
+      "size_bytes": 82754
+    },
+    "site/data/sub-01/maps/weasel_02s.webp": {
+      "sha256": "37d388a4b1e35bdc88fa2174259654bf4a50067c0bcb0c434ba071bbd3aa0acf",
+      "size_bytes": 47006
+    },
+    "site/data/sub-01/maps/wheelbarrow_05s.webp": {
+      "sha256": "2bbfd00c32e8e375d661b9ccc11297feacbc119d569c0cd10b5661fc1210d9f6",
+      "size_bytes": 92480
+    },
+    "site/data/sub-01/maps/wig_02s.webp": {
+      "sha256": "f8b5231a87e8ebdc7730d743c54bbecc953b1e0ce31e3bba81865d299ccc9e0a",
+      "size_bytes": 69132
+    },
+    "site/data/sub-01/maps/wolf_06n.webp": {
+      "sha256": "03497041d90e211c9a2cf655c6065fa992c6098892f7062cff621f5878c5a11a",
+      "size_bytes": 87108
+    },
+    "site/data/sub-01/maps/woman_05s.webp": {
+      "sha256": "8dcaac942a1d6b70893d2f71eb5606955edcf48c5001070a64329bd3a6bff5d4",
+      "size_bytes": 121950
+    },
+    "site/data/sub-01/maps/woman_06s.webp": {
+      "sha256": "ded8018aa427c16bf14481ba9c7a3f89b5811dad6abc0417ebdc5a6f63feea23",
+      "size_bytes": 62556
+    },
+    "site/data/sub-01/surf_bg.webp": {
+      "sha256": "e29e61c4925ea9073d6650eb3c99802b1798ec2a90ff7842f76b0bcdb84a4510",
+      "size_bytes": 52558
+    },
+    "site/data/sub-01/surf_labels_rois.png": {
+      "sha256": "b3ea0663124e72b30cbc051d7ce48e23b9a5e336419b5f9f23911e0efc388d77",
+      "size_bytes": 8707
+    },
+    "site/data/sub-01/surf_labels_selected.png": {
+      "sha256": "1c8338021ec3dc695d46425008ea82e2f2641adcf3768469baae07b5f1d4692d",
+      "size_bytes": 6148
+    },
+    "site/data/sub-01/surf_lookup.webp": {
+      "sha256": "7f087314eae3974c698e174f57ef4a7b9f272b7bc266b4210da9e63e68e9263d",
+      "size_bytes": 216448
+    },
+    "site/data/sub-02/bg.webp": {
+      "sha256": "cce5f899c6ba8dd76ce5a0ffc285108e336475d76806218b7d76601f7dd47ac2",
+      "size_bytes": 1056122
+    },
+    "site/data/sub-02/entry.json": {
+      "sha256": "287332112752e2d96425d3c84a3f51a52e0e53b6f338fa2a16aaaba0af5b0681",
+      "size_bytes": 89866
+    },
+    "site/data/sub-02/flat_bg.webp": {
+      "sha256": "e3b2653ea793701ca361c237ab8c97242adaefd040a8943c250e244eea31fb0f",
+      "size_bytes": 34194
+    },
+    "site/data/sub-02/flat_labels_hand.png": {
+      "sha256": "665c3b969e9c10a35057e68b47fce2a5e18a9abab4c9e127ce4968292e6342ae",
+      "size_bytes": 9776
+    },
+    "site/data/sub-02/flat_labels_rois.png": {
+      "sha256": "2ef25a4fac418b2efa90dcdee79e41533cd7298f1fe65d0f9f7bbc440644cbb3",
+      "size_bytes": 10698
+    },
+    "site/data/sub-02/flat_labels_selected.png": {
+      "sha256": "5db677e0d632d395ab8c63706091feb30fde2854c6acab91637e88c0d653f09c",
+      "size_bytes": 7924
+    },
+    "site/data/sub-02/flat_lookup.webp": {
+      "sha256": "991bfd831d1b5906467a7605fee5aac0999d54a7ead41192f5b552a9e0e8096d",
+      "size_bytes": 318680
+    },
+    "site/data/sub-02/labels_rois.png": {
+      "sha256": "906ffc27da8e42779646264816bec7c06722f91a122d43d1720e781186b500e7",
+      "size_bytes": 5338
+    },
+    "site/data/sub-02/labels_selected.png": {
+      "sha256": "da16c1604e21cca966bc657043b36615d1160e980c367f35c8c3b3d5561f83a9",
+      "size_bytes": 4370
+    },
+    "site/data/sub-02/lookup.webp": {
+      "sha256": "377320c0e4976bf842b397bec354ec7a08c05774ad4587bb538c365a7187320e",
+      "size_bytes": 40978
+    },
+    "site/data/sub-02/maps/aircraft_carrier_02s.webp": {
+      "sha256": "9b056ec1ea104c5f27d1869b2b7bac72e336cb3837057bb73e55338dae43bf6c",
+      "size_bytes": 91514
+    },
+    "site/data/sub-02/maps/aircraft_carrier_04s.webp": {
+      "sha256": "4a55a82c01a1bdb4f723898f999eade2643ab291376a2760160b3927fc6428c3",
+      "size_bytes": 98180
+    },
+    "site/data/sub-02/maps/anteater_03s.webp": {
+      "sha256": "4e7f52ddb816191a8d596f958b6db7c9ec3da6b84f87f17b115f944d572a3f28",
+      "size_bytes": 103142
+    },
+    "site/data/sub-02/maps/anvil_03s.webp": {
+      "sha256": "eccfceffa34f7aea87a67373fbbff6b18986d4450d81c032a9011e7720aeb619",
+      "size_bytes": 95600
+    },
+    "site/data/sub-02/maps/bear_04s.webp": {
+      "sha256": "0310c730377062c289bc17534482f17dcf85517ce10f2e87a9642824a832c6a5",
+      "size_bytes": 79042
+    },
+    "site/data/sub-02/maps/binoculars_06s.webp": {
+      "sha256": "9d2a2d70546b96ede959342052edea31a4e35850f78ddb107bcf8e4bcd28c943",
+      "size_bytes": 62524
+    },
+    "site/data/sub-02/maps/boxer_shorts_01b.webp": {
+      "sha256": "d0dd199c4c7e2f4a957a8508a0367524fe82f544d1b2a192fe02a928f2be0424",
+      "size_bytes": 82608
+    },
+    "site/data/sub-02/maps/boy_03s.webp": {
+      "sha256": "7c28d25e72e4eb0b95ea2e20feef5b7aae0764ffedb33f9d6e451478fc47597e",
+      "size_bytes": 73416
+    },
+    "site/data/sub-02/maps/bumper_06s.webp": {
+      "sha256": "828dc079a6b71f8b7e6aa4401248cb970f94f71b7bd34c763f09d993d0720efd",
+      "size_bytes": 91216
+    },
+    "site/data/sub-02/maps/bunkbed_03s.webp": {
+      "sha256": "41d265b9c2ce8bc713f79c59cda2c9a1adadbe73ddb2872651b6471255c5dc49",
+      "size_bytes": 109418
+    },
+    "site/data/sub-02/maps/chalice_04s.webp": {
+      "sha256": "74a45d410199b4de6ad82b63c272c770babc270a9124cc3a410db4b050f2195d",
+      "size_bytes": 110866
+    },
+    "site/data/sub-02/maps/chalkboard_05s.webp": {
+      "sha256": "63b1c80de2683ba0a21f5948a2fd3a675b79e5ddff44e756d3615cc602504f4c",
+      "size_bytes": 105418
+    },
+    "site/data/sub-02/maps/chest1_04s.webp": {
+      "sha256": "2d309f66e26cb90563a1a0928db21c5e7231da01e3625c1c5a7493c8eb35b03b",
+      "size_bytes": 85902
+    },
+    "site/data/sub-02/maps/chest1_05s.webp": {
+      "sha256": "c29e720708bda0dfbe619a4410a7991a3e6ba10479e883ce1aeea1c0839553be",
+      "size_bytes": 114502
+    },
+    "site/data/sub-02/maps/chin_04s.webp": {
+      "sha256": "eb2c9a6834f3b94e2324133097d90e1bf096d4811569c4af6e175649b747ec36",
+      "size_bytes": 79060
+    },
+    "site/data/sub-02/maps/chipmunk_03n.webp": {
+      "sha256": "203c9ca09af43b65387162bca12b41dc71b4213f30afa01745ad887686724f66",
+      "size_bytes": 87254
+    },
+    "site/data/sub-02/maps/confetti_05s.webp": {
+      "sha256": "7609411926fb9dde59d282045f135d87f1875fda970738cb5830a7c70a4220c3",
+      "size_bytes": 91476
+    },
+    "site/data/sub-02/maps/crayon_02s.webp": {
+      "sha256": "f1fce70da920d6ef74987c1f4f66aeda445851a4bd98bfb095f52dac8a194104",
+      "size_bytes": 94302
+    },
+    "site/data/sub-02/maps/cufflink_04s.webp": {
+      "sha256": "c89866aa1e56905ff348caacb9571f5e313b731d16776293da3d528c6d33d1ba",
+      "size_bytes": 84148
+    },
+    "site/data/sub-02/maps/dishwasher_06s.webp": {
+      "sha256": "29f93dc3f853c0f6834ab4765767003e805b48d27d2c31135494ccf89f926415",
+      "size_bytes": 89624
+    },
+    "site/data/sub-02/maps/dog_06s.webp": {
+      "sha256": "dda72a08675754c888054798582fb317e4b70c63ad17fb5a66c0203a93d17094",
+      "size_bytes": 70360
+    },
+    "site/data/sub-02/maps/donut_03s.webp": {
+      "sha256": "585f139c21060b25d9b5b826d45fe4065f6d1f213c0acd5541d65dd7ef653693",
+      "size_bytes": 66196
+    },
+    "site/data/sub-02/maps/doormat_01b.webp": {
+      "sha256": "d4eaa4c177f35445cf8dc6782344e17691ea8fa8f3e9cd5ad2cb8713653ab953",
+      "size_bytes": 95114
+    },
+    "site/data/sub-02/maps/footbath_06s.webp": {
+      "sha256": "7e18a99e10f5aca5a6ebf5d0604ff9839d270c7388d4bd8b4bd5d7637b4ec291",
+      "size_bytes": 131264
+    },
+    "site/data/sub-02/maps/girl_01b.webp": {
+      "sha256": "517d5f3ec687b2ce06641105ccd95b54c8b9dabb125536768bc3594ceb447b05",
+      "size_bytes": 95776
+    },
+    "site/data/sub-02/maps/girl_04s.webp": {
+      "sha256": "fa78ab754a25e4e8f5b4adc5920f954edacf38813101fcf2a47bbd476bcd816b",
+      "size_bytes": 70898
+    },
+    "site/data/sub-02/maps/gondola_03s.webp": {
+      "sha256": "8232a6b1aa07e3395d540f70c9d7b6bdd637a87dc3fb926a4444c5ef235a6dd7",
+      "size_bytes": 70778
+    },
+    "site/data/sub-02/maps/guardrail_06s.webp": {
+      "sha256": "8a07f39532ebfdfa42831be0bfe55dc639c39c3a7fe0031642434d6d82b24b37",
+      "size_bytes": 65402
+    },
+    "site/data/sub-02/maps/handcuff_01b.webp": {
+      "sha256": "fae44fb6a10044e86b2dfe48dbb83abe5a3b1200595e8327e630fe804c8d504b",
+      "size_bytes": 71286
+    },
+    "site/data/sub-02/maps/hedgehog_06s.webp": {
+      "sha256": "568a9faaafada06214a693e18761a0d1603e516d599cfafab388633964af4450",
+      "size_bytes": 129400
+    },
+    "site/data/sub-02/maps/hip_01b.webp": {
+      "sha256": "07d990388c5e191e9c6b0a255b1b21e0527b7edc6a4da8ae29f791559ae730a8",
+      "size_bytes": 77132
+    },
+    "site/data/sub-02/maps/hula_hoop_04s.webp": {
+      "sha256": "83f6a5d31b2eeef5b567f4211d3b7073db21d32b6b0405e4c4ed6a10a86b72bd",
+      "size_bytes": 104784
+    },
+    "site/data/sub-02/maps/koala_03s.webp": {
+      "sha256": "a2e8c264d2ed21a40b0f41b1d48d5225366e68d83b0d0c3fcb8137d31f65df89",
+      "size_bytes": 78804
+    },
+    "site/data/sub-02/maps/koala_06s.webp": {
+      "sha256": "fae0b02944ce0b530aca67b1c3a78b87f4e4c11c2bcaa9d486f14bf9629e0ea3",
+      "size_bytes": 78218
+    },
+    "site/data/sub-02/maps/lectern_05s.webp": {
+      "sha256": "a2082dd80b1a75fa0f8a4c1c1ad1f0654a658f7f191085b8fe5a24494e3818bf",
+      "size_bytes": 102578
+    },
+    "site/data/sub-02/maps/leggings_04s.webp": {
+      "sha256": "433ec43c51bff59aecebaf906e532ac267a24ee25d916291938f07ef79a9f85f",
+      "size_bytes": 98570
+    },
+    "site/data/sub-02/maps/leggings_05s.webp": {
+      "sha256": "a5ba346459aa101667d2d44db585294761f1270652f8235b4a32dd848dec2a23",
+      "size_bytes": 61672
+    },
+    "site/data/sub-02/maps/limousine_03s.webp": {
+      "sha256": "4676a2e93eeff919a6c430f22eb9af187dd6c411043dad50cef2425d2fa5bb4a",
+      "size_bytes": 88244
+    },
+    "site/data/sub-02/maps/lion_06s.webp": {
+      "sha256": "e94eaab28c9f45473e9409bb0314cebb75f0aef20932788d6345efaec2bc6f73",
+      "size_bytes": 69716
+    },
+    "site/data/sub-02/maps/man_04s.webp": {
+      "sha256": "70c515a3f74b07c181a59a58ae2218a1c50ae05b7beabfa38965d56c3f6f5398",
+      "size_bytes": 66508
+    },
+    "site/data/sub-02/maps/manatee_01b.webp": {
+      "sha256": "a14304a8ebc06f4a5f22887457b2a73e2fe985cc9af1b657573f69f3b667a5b2",
+      "size_bytes": 109848
+    },
+    "site/data/sub-02/maps/mascara_01b.webp": {
+      "sha256": "d4fdce573adcf62b682096999606c66e7e7c3b51bda57de4acbf51c8b551988e",
+      "size_bytes": 82836
+    },
+    "site/data/sub-02/maps/monkey_01b.webp": {
+      "sha256": "6a1ed921d8496b839358239a3d0b7e45b1ebf89e2f19cf21ca52b42c0b6765b1",
+      "size_bytes": 126842
+    },
+    "site/data/sub-02/maps/monkey_02s.webp": {
+      "sha256": "aba08bfec8cc85246b0a2404e5e9f26946119f480a2edcf30972c2f3a15f2577",
+      "size_bytes": 82940
+    },
+    "site/data/sub-02/maps/noise_ceiling.webp": {
+      "sha256": "70bfd823980c88c9ac5cb49df46ca368524c0efbeef596759b596936af560548",
+      "size_bytes": 81484
+    },
+    "site/data/sub-02/maps/nose_02s.webp": {
+      "sha256": "12fe963acb07fce99d851c75861634013c4113a11a2188b883ebd34610a1e0a0",
+      "size_bytes": 84618
+    },
+    "site/data/sub-02/maps/otter_06n.webp": {
+      "sha256": "3451d3973e8da5362a4d1cce97063fb5af41e33fd75b4383db967ac2921b0e6f",
+      "size_bytes": 80892
+    },
+    "site/data/sub-02/maps/panda_01b.webp": {
+      "sha256": "a490ac3977dc59f01c14b96b84161f20045058dd4d5cb2806268edc78c20fb6d",
+      "size_bytes": 96308
+    },
+    "site/data/sub-02/maps/pogo_stick_03s.webp": {
+      "sha256": "c21c7da2a2320ecf8bd010a31a59bdcc0183d0c3cfb96b8624e6d9479855f834",
+      "size_bytes": 88170
+    },
+    "site/data/sub-02/maps/projector_04s.webp": {
+      "sha256": "283172d0076ed3c89e37ddc6732489ab40163748451cd5646d007c5f0e5df88c",
+      "size_bytes": 98350
+    },
+    "site/data/sub-02/maps/rattle_01b.webp": {
+      "sha256": "420f8e0dc0c30e03fdea9031802bfbd75ccfb00510650b474aea3b503b5e145c",
+      "size_bytes": 101504
+    },
+    "site/data/sub-02/maps/refrigerator_03s.webp": {
+      "sha256": "0c0f1fd4f0b217c86539c861376ab679db15d423399cbb056c9175d9ca00c0c5",
+      "size_bytes": 89470
+    },
+    "site/data/sub-02/maps/robot_03n.webp": {
+      "sha256": "293ed50e82ab8c2bd97f1b831e6cc52448bdb4ebe33062a2cc60ef458a89f474",
+      "size_bytes": 88204
+    },
+    "site/data/sub-02/maps/scanner_03s.webp": {
+      "sha256": "356b9030a253ae4edc660a8863ea0f3126192a47fabc967d11ff658ed34a457e",
+      "size_bytes": 83770
+    },
+    "site/data/sub-02/maps/scanner_05s.webp": {
+      "sha256": "d87bf086d39d0c4f46e49b5fe3ffcde588b28a983c3c6f3d54aeccbcb880fbf4",
+      "size_bytes": 71510
+    },
+    "site/data/sub-02/maps/scanner_06s.webp": {
+      "sha256": "cb21811c51a4c79999b92d00f1a9244690b7e2c92ade003e037bcc146767ed74",
+      "size_bytes": 74088
+    },
+    "site/data/sub-02/maps/scoreboard_02s.webp": {
+      "sha256": "7803a0b6fedc1dedfe3e0def4f0c3b5652c1a29494c63e906ab24c99203bfaf7",
+      "size_bytes": 83796
+    },
+    "site/data/sub-02/maps/seagull_06s.webp": {
+      "sha256": "3cff31d21b3e4944260716bf39caf7cc51a4caff762c7e88a25caad27291808a",
+      "size_bytes": 71866
+    },
+    "site/data/sub-02/maps/sheep_06s.webp": {
+      "sha256": "229ed5e492014c9b1023d47ef6a7fbf14833841a122c1108b515934df09fb02f",
+      "size_bytes": 116882
+    },
+    "site/data/sub-02/maps/sink_03s.webp": {
+      "sha256": "7b7bd310b5cc8f5f9d96846154eece69d4281ddbc1753ed4ce69144f5d417988",
+      "size_bytes": 91064
+    },
+    "site/data/sub-02/maps/sloth_02s.webp": {
+      "sha256": "5fa52043bed8f497ae761608e2ad0337ccb7cae7808bf628ab7664ab81829abf",
+      "size_bytes": 85472
+    },
+    "site/data/sub-02/maps/sloth_04s.webp": {
+      "sha256": "b619054428ad7173936878fa52def3ca203b642cb59ea51b0520c8455409b927",
+      "size_bytes": 100886
+    },
+    "site/data/sub-02/maps/sloth_06s.webp": {
+      "sha256": "051e8669c5650916827c1bc041c9677734974804e64990db2d2b882505caacb6",
+      "size_bytes": 133544
+    },
+    "site/data/sub-02/maps/stair_01b.webp": {
+      "sha256": "452f4bc5876659d3dc3c430dd32d3d758a7842f3e319b856c0a897e8722cddfd",
+      "size_bytes": 133818
+    },
+    "site/data/sub-02/maps/stair_05s.webp": {
+      "sha256": "e3e46fe382869873ce45c37bb30b3b69cd4e926113aae6af3965e40b609fcd19",
+      "size_bytes": 81838
+    },
+    "site/data/sub-02/maps/streetlight_04s.webp": {
+      "sha256": "6d7ccf28bd8e2d27407046e69cfd6ee96fde8643787caac47522e91d0e2824a8",
+      "size_bytes": 70388
+    },
+    "site/data/sub-02/maps/sunroof_05s.webp": {
+      "sha256": "38b316746254a2d97c4b32906ca3814e2357d830a596f26109078a85d0cf390c",
+      "size_bytes": 83698
+    },
+    "site/data/sub-02/maps/suspenders_03s.webp": {
+      "sha256": "2125735afd3e7ce6f0f02c4ca023bd00ff17730f361a61b1ad5d5cf245bb1836",
+      "size_bytes": 84046
+    },
+    "site/data/sub-02/maps/sweatsuit_01s.webp": {
+      "sha256": "f1c70ee14eb807a386190cbb370fee67223b44d246540a79a902b6c55e07228b",
+      "size_bytes": 93042
+    },
+    "site/data/sub-02/maps/tag_03s.webp": {
+      "sha256": "91656f1a9c7126bb148645a0a980070ae4c57a5bfb6da501fd0a41509e64c62e",
+      "size_bytes": 92436
+    },
+    "site/data/sub-02/maps/tag_05s.webp": {
+      "sha256": "8ea96c79b4b00e868cb4ed40fd3c4099d1f34964aeee4bb3b44e4bcc2c0037c7",
+      "size_bytes": 89830
+    },
+    "site/data/sub-02/maps/television_04s.webp": {
+      "sha256": "a8ffd674c88c03aeb5014ab127e05eecc190fdaf66a22dbb124248a1a4761387",
+      "size_bytes": 83854
+    },
+    "site/data/sub-02/maps/tiger_05s.webp": {
+      "sha256": "d9521f732e0e01d4c01925d36b4da759137a1116087234dbdd6442b58f8750f2",
+      "size_bytes": 87992
+    },
+    "site/data/sub-02/maps/tongs_01s.webp": {
+      "sha256": "a74e242e3b5a499697eb4e13fde4df268092e04a0044536b1852ee4cc1377d32",
+      "size_bytes": 75254
+    },
+    "site/data/sub-02/maps/touchpad_03s.webp": {
+      "sha256": "1462b21c1493dc34a854f2886c1408acec2113ac3c9dbc72b46fd7eca79df3e3",
+      "size_bytes": 103106
+    },
+    "site/data/sub-02/maps/towel_rack_04s.webp": {
+      "sha256": "f7dd331356a796971562bf34736c5be731f67ca2d14c8c1604696f1dcd003f23",
+      "size_bytes": 136150
+    },
+    "site/data/sub-02/maps/trap_04s.webp": {
+      "sha256": "d1685a8c8f7bb0f93482d4cd0ee6e87ddae07d237c924c26c47a0842217f5abb",
+      "size_bytes": 82696
+    },
+    "site/data/sub-02/maps/tuxedo_01b.webp": {
+      "sha256": "81de3ea698a66b6edfb076a39f95339f044007361525671276bcb397657422fb",
+      "size_bytes": 75424
+    },
+    "site/data/sub-02/maps/undershirt_03s.webp": {
+      "sha256": "0f53f9b0f00340c7388399b91135b8005412c42994e47b660a75bd3d74ef3e89",
+      "size_bytes": 92564
+    },
+    "site/data/sub-02/maps/walrus_01b.webp": {
+      "sha256": "fa433c262f6b48aeede6b72a26a0c40f6422dd18de415991c35a88c89b47ce36",
+      "size_bytes": 92688
+    },
+    "site/data/sub-02/maps/windowsill_02s.webp": {
+      "sha256": "1b29427db3c1db28421702044c13f560ea6283b5aa13544ade1e244ef41ba8b7",
+      "size_bytes": 68386
+    },
+    "site/data/sub-02/maps/woman_03s.webp": {
+      "sha256": "fd848a560bfb079a9fc9ff0359daa0cf59f4079950a5f268f701056d3f8e126d",
+      "size_bytes": 63868
+    },
+    "site/data/sub-02/surf_bg.webp": {
+      "sha256": "366762435e28a2bb775d4a894378cded50fc021861d6860ba4f176753019a55e",
+      "size_bytes": 48330
+    },
+    "site/data/sub-02/surf_labels_rois.png": {
+      "sha256": "ed492df19317bae8a4281c7accb81d84dbec245a766973238c23e209989db622",
+      "size_bytes": 7991
+    },
+    "site/data/sub-02/surf_labels_selected.png": {
+      "sha256": "dbcae68e675ae601587a66f1da19907e000dd47d7dbf35bf417562c689991a43",
+      "size_bytes": 6026
+    },
+    "site/data/sub-02/surf_lookup.webp": {
+      "sha256": "5ef2e2bfa3c3fe0b4b7fd316256473d46acfde77f5f99c4d647395855bfb3053",
+      "size_bytes": 218374
+    },
+    "site/data/sub-03/bg.webp": {
+      "sha256": "65fccee5c6ee3f81832b1d2c44ab294a140e1f5860e76c06243ad5f92d05b3c3",
+      "size_bytes": 866788
+    },
+    "site/data/sub-03/entry.json": {
+      "sha256": "ec0bad0f21a329de65dd9d1b6cae078799a08742722c271a25c29c932c443aef",
+      "size_bytes": 103913
+    },
+    "site/data/sub-03/flat_bg.webp": {
+      "sha256": "1dad1a427635f1f71a9432f2884491b0cee9e4384f5c28081adbeeaa248e09dd",
+      "size_bytes": 37846
+    },
+    "site/data/sub-03/flat_labels_hand.png": {
+      "sha256": "417440ebb866c0fe220e263b8edcefb321dd5442281d3dfaf0fafd86aa223536",
+      "size_bytes": 11201
+    },
+    "site/data/sub-03/flat_labels_rois.png": {
+      "sha256": "55854e04e9bdd324378f7f3512197af142229a05079677e81e523c749fabb1b5",
+      "size_bytes": 16348
+    },
+    "site/data/sub-03/flat_labels_selected.png": {
+      "sha256": "ee96a116275c58cd3517e280169e2b0e59e0bfd27638e7291a934051a043bc1d",
+      "size_bytes": 9263
+    },
+    "site/data/sub-03/flat_lookup.webp": {
+      "sha256": "37fb63abfb6a2ec85e1bb7019dcec8e242b2c3c076b1bf6709c894b3c00696fa",
+      "size_bytes": 345768
+    },
+    "site/data/sub-03/labels_rois.png": {
+      "sha256": "92a1a65bdb8f524ba974899a814f768356e2155a250777e3f281294c2d4bc999",
+      "size_bytes": 6250
+    },
+    "site/data/sub-03/labels_selected.png": {
+      "sha256": "eb78864d7d89af55e0f2ff0fb06667a0dceabad253077d6ff58eb9143fb6bc18",
+      "size_bytes": 4122
+    },
+    "site/data/sub-03/lookup.webp": {
+      "sha256": "59002f2c4a1e403fa47dc627f8e3a936f4635e7f73c44bb42dc89c4a7849de25",
+      "size_bytes": 37888
+    },
+    "site/data/sub-03/maps/alligator_05s.webp": {
+      "sha256": "69bb4a988ad38e6233490dc44ff6f524d36fc8483f55ac79233cc7935d7225f7",
+      "size_bytes": 70730
+    },
+    "site/data/sub-03/maps/baby_04s.webp": {
+      "sha256": "ea2bd9ac7c5f7b2a163a94876b76acaa60db1557ea888bf8e0e40a853b427b73",
+      "size_bytes": 93428
+    },
+    "site/data/sub-03/maps/bear_01b.webp": {
+      "sha256": "12d018888045e20f5b4fe3530f2bd5fb3c1ad394b03ccb9487d1d44209bb46a0",
+      "size_bytes": 74344
+    },
+    "site/data/sub-03/maps/bench_03s.webp": {
+      "sha256": "f612926235eb524b9862b29fd2dd651ae1e2f4b76f8e2a8a974975a56aaefd1b",
+      "size_bytes": 70678
+    },
+    "site/data/sub-03/maps/blind_03s.webp": {
+      "sha256": "926be59726954d9907e98c592d77b01b2200174b82a34daafd86090382708b58",
+      "size_bytes": 69308
+    },
+    "site/data/sub-03/maps/boat_04s.webp": {
+      "sha256": "5b3955aa4eb244a24069a6bcba12eae3a63d143adb59568a471e27d573a4e551",
+      "size_bytes": 73256
+    },
+    "site/data/sub-03/maps/book_05s.webp": {
+      "sha256": "d42a45d04c944925fea1bec2d8b59498fa39f3c4fe0f0e21beb8fdfe9a29f624",
+      "size_bytes": 86184
+    },
+    "site/data/sub-03/maps/boxer_shorts_01b.webp": {
+      "sha256": "e2faa3e13b7a42c192b01c73d700f22920ef792da662bb7b7ed3739f8fb2f85d",
+      "size_bytes": 71936
+    },
+    "site/data/sub-03/maps/boy_01b.webp": {
+      "sha256": "778fdb82150aa72afc244676069efaa5696dd4f42405b8086d19341e5949c056",
+      "size_bytes": 76144
+    },
+    "site/data/sub-03/maps/boy_04s.webp": {
+      "sha256": "ffdb6dc6cc7d94b65a33e203305d76048ef5d8c4b0d020229c8dc9653781ec63",
+      "size_bytes": 85776
+    },
+    "site/data/sub-03/maps/bunkbed_05s.webp": {
+      "sha256": "2a3271311a938377c97f3e37674c2575fb26cf8fef757767bee2b207db951474",
+      "size_bytes": 115508
+    },
+    "site/data/sub-03/maps/camera2_02s.webp": {
+      "sha256": "10d5c94471b66e91f628de08a953f4b14a38db2bf8e7b8507601a41f5b395e3c",
+      "size_bytes": 84586
+    },
+    "site/data/sub-03/maps/chair_06s.webp": {
+      "sha256": "d133a8698593876a1834bab500e38063da5bfabaacd4964b15078994fb163921",
+      "size_bytes": 77730
+    },
+    "site/data/sub-03/maps/chin_06s.webp": {
+      "sha256": "52d84952b3d5ff391edc319e476de109fb303a5638e272289f7db7f463b73a2a",
+      "size_bytes": 95914
+    },
+    "site/data/sub-03/maps/chipmunk_03n.webp": {
+      "sha256": "d67a805c2a3f97a63b6d1b96f713477c06360996677988f07cebc793b3dcb9a1",
+      "size_bytes": 56322
+    },
+    "site/data/sub-03/maps/clarinet_02n.webp": {
+      "sha256": "8b268dcfc8d0e421ee4319b0ebbfd35930d85b0b1198cb3971f677cfefc4846b",
+      "size_bytes": 69752
+    },
+    "site/data/sub-03/maps/clarinet_06s.webp": {
+      "sha256": "db76a3f615af050b31bd7fac7c6cf38fb9a2205df549a1fbc5021d187131b59a",
+      "size_bytes": 77566
+    },
+    "site/data/sub-03/maps/contact_lens_04s.webp": {
+      "sha256": "c50468a6c523328285057177430433b4eadab15d03279753191cdd437289a6df",
+      "size_bytes": 95132
+    },
+    "site/data/sub-03/maps/crate_04s.webp": {
+      "sha256": "4e3f52863d388ed67e6d502a828061f0ba159f2acf59da4686570de7a9d7f505",
+      "size_bytes": 81916
+    },
+    "site/data/sub-03/maps/dog_06s.webp": {
+      "sha256": "3cdb4466eaed04853bfda5ab9473c214285251337d1b8af2955c384cbf16bf26",
+      "size_bytes": 78312
+    },
+    "site/data/sub-03/maps/doll_04s.webp": {
+      "sha256": "2c6555aa695bb27068ddb9e485809cb7d76b987cd8edbc1de50efac5efb6a88c",
+      "size_bytes": 99250
+    },
+    "site/data/sub-03/maps/drawer_05s.webp": {
+      "sha256": "24cf12486ec443c93eaacd832c38074c546a274d70510db08b5208341471bce2",
+      "size_bytes": 81354
+    },
+    "site/data/sub-03/maps/elephant_03n.webp": {
+      "sha256": "2a6023354a00de96a3785a07af7f1739c7b1e2368ed371f907ebf44d1cc662ed",
+      "size_bytes": 53278
+    },
+    "site/data/sub-03/maps/face_01b.webp": {
+      "sha256": "f26a232ca12c49558a3c1fe2059f61c9caca8e2fa76025634263c44fbb736780",
+      "size_bytes": 99708
+    },
+    "site/data/sub-03/maps/face_03s.webp": {
+      "sha256": "6335af7aa26409df4216bbfceb27da4fa4506c9f20faee0d9df813190adf1f2f",
+      "size_bytes": 65222
+    },
+    "site/data/sub-03/maps/face_06s.webp": {
+      "sha256": "a67a33300c4d47c22a8546851d607aa0d4084d2e9cfa7db25dcc987420d220b0",
+      "size_bytes": 115128
+    },
+    "site/data/sub-03/maps/ferret_05s.webp": {
+      "sha256": "8c3cfa51e0472ba534c7de491e73e0eda1d5ce733c27acf559a4ff94ffe54fca",
+      "size_bytes": 56284
+    },
+    "site/data/sub-03/maps/filing_cabinet_01b.webp": {
+      "sha256": "1b138f43fa31b2c443f08d4ceb92e891f068e6b0ff8de14b4316ce4bae846543",
+      "size_bytes": 85656
+    },
+    "site/data/sub-03/maps/football_helmet_02s.webp": {
+      "sha256": "6325fe0b80768c5966f79fe08fcd75cc02b7544bd12e6458f2ab223714e550e7",
+      "size_bytes": 83692
+    },
+    "site/data/sub-03/maps/gargoyle_03s.webp": {
+      "sha256": "9cd3f7509ad47979e51fb21bb8379be1df2c09e3f182b48655c0ce30eb1ed203",
+      "size_bytes": 79922
+    },
+    "site/data/sub-03/maps/go-kart_02s.webp": {
+      "sha256": "cd50510bbde19a5f81b6856b3eac5a7955dccd530fc5acb49624841a3fe8719e",
+      "size_bytes": 64836
+    },
+    "site/data/sub-03/maps/gondola_03s.webp": {
+      "sha256": "7345d34de52f6bd349af873044ec51c23175afa83eb3a873e598f30d908ace67",
+      "size_bytes": 54410
+    },
+    "site/data/sub-03/maps/groundhog_04s.webp": {
+      "sha256": "4b8413bde7e58f9ad301faf44dfce7e30d23bfafe27a6ab456d2ec461befebad",
+      "size_bytes": 88550
+    },
+    "site/data/sub-03/maps/guardrail_01b.webp": {
+      "sha256": "eeaf6e035a86352fd96318396b73f1e49aea32904aa6bf1c860743afb1e3308a",
+      "size_bytes": 100988
+    },
+    "site/data/sub-03/maps/guardrail_03s.webp": {
+      "sha256": "50dc67b64fb1d0104fdb89bd57690b79236347fb315671251851c8b286426580",
+      "size_bytes": 75218
+    },
+    "site/data/sub-03/maps/guardrail_05s.webp": {
+      "sha256": "64ce4eb63957696bd976b216cb3cf3130b4787cacf6961cec29512aa2056affb",
+      "size_bytes": 76132
+    },
+    "site/data/sub-03/maps/guillotine_06s.webp": {
+      "sha256": "6ed9e6ca0bbbd943a5e9835739b8a13cca23e8b5a058d0a279d2e2a4ed9d935e",
+      "size_bytes": 69640
+    },
+    "site/data/sub-03/maps/hammock_02s.webp": {
+      "sha256": "55870bdcb8513d4671cf3a027c23f0267c85f7a451adfec2c689620b45616c12",
+      "size_bytes": 75572
+    },
+    "site/data/sub-03/maps/hammock_06s.webp": {
+      "sha256": "9769683576b4c50cd025e6f25a27b6db5dd13a1b23ab4cb2d9886076e0a81358",
+      "size_bytes": 76942
+    },
+    "site/data/sub-03/maps/hamster_05s.webp": {
+      "sha256": "1e6982b4280acbada05f55cee616323dcc7ad305734f967974a4dc7d09282b60",
+      "size_bytes": 63538
+    },
+    "site/data/sub-03/maps/hedgehog_06s.webp": {
+      "sha256": "764b609d0d1ea020fae4d11ef9c127990be7745bfcc9697a37e0e1d4f857728d",
+      "size_bytes": 99648
+    },
+    "site/data/sub-03/maps/hip_02s.webp": {
+      "sha256": "728fef3c03820002f542c4d631fc25de6326c8d8eb8bdcce82b0308dfe64367d",
+      "size_bytes": 64558
+    },
+    "site/data/sub-03/maps/hula_hoop_06s.webp": {
+      "sha256": "fea13af4be829a8230dc1282988e215580c09ded4a9688735a80fe2ebcc9d54c",
+      "size_bytes": 78410
+    },
+    "site/data/sub-03/maps/kangaroo_03n.webp": {
+      "sha256": "0e5535ea5d504a413eb790776bd403837bf8c239b6388aabc941831b1e2b06cb",
+      "size_bytes": 73822
+    },
+    "site/data/sub-03/maps/koala_05s.webp": {
+      "sha256": "117b2075869aeefe0f5963337742fe4c6d04400bf996aa842340c3096e46f5d7",
+      "size_bytes": 114886
+    },
+    "site/data/sub-03/maps/lawnmower_01b.webp": {
+      "sha256": "c12b429f715951157ecf848e56f50eb014ed56e1b25577f50860e0bf1fa4f6af",
+      "size_bytes": 81216
+    },
+    "site/data/sub-03/maps/mailbox_03s.webp": {
+      "sha256": "538c433faa99efe466c266bc1189dd6cc11bb405518b192811243e1dd016a67a",
+      "size_bytes": 87812
+    },
+    "site/data/sub-03/maps/mask_01b.webp": {
+      "sha256": "0578abe5f84830c57d0266003a24133f92346ca4a76410c741ff8684431eb1e7",
+      "size_bytes": 68660
+    },
+    "site/data/sub-03/maps/mosquito_net_01b.webp": {
+      "sha256": "31bfd7c8dc6101678d3e0e04cddc1dd4873ba3896e9cb277705eb95de24fe205",
+      "size_bytes": 52432
+    },
+    "site/data/sub-03/maps/noise_ceiling.webp": {
+      "sha256": "1654edcc2dbf93b7e0359707b30b9b2bff85e69588186ce4b7cd10f38d439441",
+      "size_bytes": 80710
+    },
+    "site/data/sub-03/maps/panda_02s.webp": {
+      "sha256": "44a42f9ebd51b923d600a6d339f015fa1a5f434d9b5bc43676063303efdedc27",
+      "size_bytes": 68344
+    },
+    "site/data/sub-03/maps/panda_03s.webp": {
+      "sha256": "d6e1ba0d77ca38d0e3490b5e2c4945e077f4e21ab8f768b3c86218eb4d67124b",
+      "size_bytes": 70492
+    },
+    "site/data/sub-03/maps/pantyhose_06s.webp": {
+      "sha256": "908a437e747f1c730f317250f850d6f0b74b90b629be5450e448463b4ca90951",
+      "size_bytes": 72688
+    },
+    "site/data/sub-03/maps/pistachio_04s.webp": {
+      "sha256": "d251f096d435a0421ee2a5f8254d48d40052c2025855ab011141dc5b1941170e",
+      "size_bytes": 96752
+    },
+    "site/data/sub-03/maps/railing_03s.webp": {
+      "sha256": "5e7ac75dc1323c4193208b8091a3dc852f0efa915361ac990d0b1e1ed6fc6fc1",
+      "size_bytes": 73672
+    },
+    "site/data/sub-03/maps/railing_05s.webp": {
+      "sha256": "a3c946d6f6aa92f76553c3c847a1560bbd72156a1b7f5e9eb7abc8301870beb0",
+      "size_bytes": 70868
+    },
+    "site/data/sub-03/maps/rat_01b.webp": {
+      "sha256": "142c520b0de6764727e8b8907e1e6131724444a6128bcc7520625e8f4e2be23a",
+      "size_bytes": 98364
+    },
+    "site/data/sub-03/maps/road_sign_03s.webp": {
+      "sha256": "b1b6e87c5f2493121d15e01ea3210385ec8ff3291685c30e392dd1c6fc974923",
+      "size_bytes": 90348
+    },
+    "site/data/sub-03/maps/robot_05s.webp": {
+      "sha256": "95c62023c2accb9e939507ba18908e0ad764de74b516efe2568c56825b53d56a",
+      "size_bytes": 73548
+    },
+    "site/data/sub-03/maps/scarecrow_02s.webp": {
+      "sha256": "99a0efd601e9b090f8159db8aded403c946b01ec0f0173cbbf9d1b817d32b5a8",
+      "size_bytes": 54922
+    },
+    "site/data/sub-03/maps/scorpion_04s.webp": {
+      "sha256": "90411b1b7a773bc41c4fb84503a95b0b724328e780fcef5015afb452fe03850f",
+      "size_bytes": 115164
+    },
+    "site/data/sub-03/maps/sloth_01b.webp": {
+      "sha256": "4e9725fca47d9cb83f6ea39a3c2afaf18898bd58ab806663f2965bee9b01167a",
+      "size_bytes": 80340
+    },
+    "site/data/sub-03/maps/sloth_03s.webp": {
+      "sha256": "e60be1b646ec436f54b57527d75f592030116f703c1269b5126325033e25ee74",
+      "size_bytes": 64520
+    },
+    "site/data/sub-03/maps/snake_06s.webp": {
+      "sha256": "2abc53b289254c4b7c3356b416e19b495e092f8604cd21f50fa5fb4f276cdfaf",
+      "size_bytes": 78946
+    },
+    "site/data/sub-03/maps/squeegee_01b.webp": {
+      "sha256": "c018515d16b1cf69a8e9e8c60f484c9ec2dc2b0bfb182ecd3217600e6e4d7175",
+      "size_bytes": 64154
+    },
+    "site/data/sub-03/maps/stair_01b.webp": {
+      "sha256": "dc1c25e1b9525d025cc69bb8ca196b26c6f964b99e006598be019dad205293b1",
+      "size_bytes": 68794
+    },
+    "site/data/sub-03/maps/stair_06s.webp": {
+      "sha256": "f3f9e134fcfca65d623a07a23776a79a0c01187c3de9ccf32a81077b9d880595",
+      "size_bytes": 71518
+    },
+    "site/data/sub-03/maps/stopwatch_03s.webp": {
+      "sha256": "13c1c3bf065a37fb4a922bb86df6b00fa6845d586334de4ea17a4312a694a225",
+      "size_bytes": 71356
+    },
+    "site/data/sub-03/maps/submarine_06n.webp": {
+      "sha256": "006f15f0ce36bd8dd3c361b8def4c5ed4142c17b5a01dac78931fb1110a185fa",
+      "size_bytes": 84702
+    },
+    "site/data/sub-03/maps/subway_05s.webp": {
+      "sha256": "4b2094afefd89a8c10e57f098216d18a5e492f71b65549f6dca2bcbe2efa8178",
+      "size_bytes": 63150
+    },
+    "site/data/sub-03/maps/sunroof_01b.webp": {
+      "sha256": "df4b6fba74cb9985f206f4edfca29eed758f4aa03ae43e54e3919a6dcdd2c9e2",
+      "size_bytes": 72512
+    },
+    "site/data/sub-03/maps/television_02n.webp": {
+      "sha256": "39547ac40ccd1cb29c86e29fdc5d6e2e3cd418aee774b4f87af0acb5f5b9fa98",
+      "size_bytes": 68714
+    },
+    "site/data/sub-03/maps/tent_04s.webp": {
+      "sha256": "e00d1dced29f69252586b3a4799d38d32e5f7d66549af1128c5284dbf58d2ca7",
+      "size_bytes": 68266
+    },
+    "site/data/sub-03/maps/tent_05n.webp": {
+      "sha256": "6ed7bbb43a99f0032c3290e82dd34ce466232c08d1f35a92240f9f3d6a902559",
+      "size_bytes": 77072
+    },
+    "site/data/sub-03/maps/thermos_04s.webp": {
+      "sha256": "99811246dbc3bfa25abc8d410dcde6b8acd658366864937186fc639a6eeacd60",
+      "size_bytes": 78678
+    },
+    "site/data/sub-03/maps/tiger_03s.webp": {
+      "sha256": "af0f3e7d094d11600bc783ed172ac5ba09774977017d187d11d16a82548354c8",
+      "size_bytes": 71446
+    },
+    "site/data/sub-03/maps/toilet_05s.webp": {
+      "sha256": "c02482ab937ed74b7ee30d5662281f46e65f35ed141399d673be08c44d4feb49",
+      "size_bytes": 63560
+    },
+    "site/data/sub-03/maps/tractor_05n.webp": {
+      "sha256": "015020717449482bce4862c88366f380d8102079401c6033a6e102e8faabe22e",
+      "size_bytes": 76040
+    },
+    "site/data/sub-03/maps/train_05s.webp": {
+      "sha256": "3a78cc668ce2a8c5d9bb89e74a557b25c184b13ccb64f77f81fb1a1a38d00b90",
+      "size_bytes": 76492
+    },
+    "site/data/sub-03/maps/tuxedo_02s.webp": {
+      "sha256": "ec3713a38473761db13bf877b6de10361ab0240b2e613c26a924a044e916bad0",
+      "size_bytes": 89476
+    },
+    "site/data/sub-03/maps/uniform_03s.webp": {
+      "sha256": "06531a0f0c46e65cf7a739c0398c54a362b98e8242491c7b2733423fb3e11c67",
+      "size_bytes": 61990
+    },
+    "site/data/sub-03/maps/uniform_04s.webp": {
+      "sha256": "ea778936ee6c1a0f772beab1208ce74b0ddf565eade2e846f22fb9ca09a6f158",
+      "size_bytes": 56284
+    },
+    "site/data/sub-03/maps/uniform_06s.webp": {
+      "sha256": "674e12d26d8ec0ed9c25b87cf01ebd564da059ab666b9152a7f7df1f87d75c84",
+      "size_bytes": 66894
+    },
+    "site/data/sub-03/maps/wallet_02s.webp": {
+      "sha256": "2d30bf2cb02124aa99dfddd4246aac1b659f682b32dba427af83b2b6e227cead",
+      "size_bytes": 57458
+    },
+    "site/data/sub-03/maps/warthog_02s.webp": {
+      "sha256": "8827789f14d82b1f1c07449e1614eb84180550143e2d7b8e2ba95d2f5762f3fa",
+      "size_bytes": 94684
+    },
+    "site/data/sub-03/maps/warthog_04n.webp": {
+      "sha256": "f064dcc4553e0983f9bea3a4edeffb403ab1edc46209fc7814f2a3f6447f0935",
+      "size_bytes": 81652
+    },
+    "site/data/sub-03/maps/weasel_01b.webp": {
+      "sha256": "99b45ff271871c75ffd5207b7d54b75744f1da952602a79f25623150d400a73d",
+      "size_bytes": 88608
+    },
+    "site/data/sub-03/maps/weasel_05n.webp": {
+      "sha256": "a150ac906b6da44cfbdb2e45889a30ddf91c99b8ad077ee5ac63ec8dfc7fbaf8",
+      "size_bytes": 74074
+    },
+    "site/data/sub-03/maps/wig_05s.webp": {
+      "sha256": "af3266ce1770a740b59932abe0b7319d0c37b91dceff94855b4e82d5c948e229",
+      "size_bytes": 76084
+    },
+    "site/data/sub-03/maps/windowsill_03s.webp": {
+      "sha256": "fbda26404d6e7613bac9e97600b27345f54844a9b002a0fa73a8ad64a33535ef",
+      "size_bytes": 66634
+    },
+    "site/data/sub-03/maps/windowsill_06s.webp": {
+      "sha256": "37083528244637ef4dfe5a7243cb7a6ccc9e841867b72c804f3f4cbfb089dfc7",
+      "size_bytes": 66136
+    },
+    "site/data/sub-03/maps/wolf_03s.webp": {
+      "sha256": "a720d64517ef2c6407d8490beeb8fa511c804827b417744a410a1e704ce5f31d",
+      "size_bytes": 80162
+    },
+    "site/data/sub-03/maps/worm_05n.webp": {
+      "sha256": "0b7cc6b10162bfff185b3fe5f9ad8dffadd9daa395eee21a7d56daf47275e583",
+      "size_bytes": 77916
+    },
+    "site/data/sub-03/surf_bg.webp": {
+      "sha256": "1446f8de47a57349c1624a94983c5546333fca8c9c42916bcd81d4f3653fdc26",
+      "size_bytes": 51674
+    },
+    "site/data/sub-03/surf_labels_rois.png": {
+      "sha256": "602c486f43ee5f748b1a7a3289fd6ce320787f1c7f35d8f2fff30f7631980780",
+      "size_bytes": 10628
+    },
+    "site/data/sub-03/surf_labels_selected.png": {
+      "sha256": "1ea812e2d0d26ed03dfe9035c4b3ead00c7020a8186b9c22e5f813fc8db670e9",
+      "size_bytes": 6383
+    },
+    "site/data/sub-03/surf_lookup.webp": {
+      "sha256": "10efb078f3d7516dd87475e8b24a5bbffbbac83a834cbff3158f39b20d101096",
+      "size_bytes": 221310
+    },
+    "site/data/sub-06/bg.webp": {
+      "sha256": "bb50a61ce5d5b725e642e0d3a6b8477e77d6671ccfef8a1d318a36ad1b689e24",
+      "size_bytes": 857900
+    },
+    "site/data/sub-06/entry.json": {
+      "sha256": "0f7c500dae776d4a4147b9c953a8b2b71e50a123f87df53c0f09d84571141b5c",
+      "size_bytes": 91415
+    },
+    "site/data/sub-06/flat_bg.webp": {
+      "sha256": "ec7f62d10dbffe9cfde3da5ff30c6878717b054f4447da20babd8706bfb707bd",
+      "size_bytes": 36816
+    },
+    "site/data/sub-06/flat_labels_rois.png": {
+      "sha256": "3501b2c02ec06139d8a461ac7083844616299f29767ad59a0a563780b9245bd4",
+      "size_bytes": 13589
+    },
+    "site/data/sub-06/flat_labels_selected.png": {
+      "sha256": "706b25a71d752e982bb9cf55088e148a09aa2c619d372fc21c6773d6f0cc318d",
+      "size_bytes": 10409
+    },
+    "site/data/sub-06/flat_lookup.webp": {
+      "sha256": "57adaa5b9a178ceb4e32d6166cf495c0909adc0b00c66b47a601fefbc7baf53f",
+      "size_bytes": 313314
+    },
+    "site/data/sub-06/labels_rois.png": {
+      "sha256": "532f8678c3908a7244ccb44079d3d5977106efd3d4e534ae1707819ad08685fa",
+      "size_bytes": 4993
+    },
+    "site/data/sub-06/labels_selected.png": {
+      "sha256": "debd60781683d22883aa359be680ab88cb03833dc912e4f08bce784f5c7901bf",
+      "size_bytes": 4187
+    },
+    "site/data/sub-06/lookup.webp": {
+      "sha256": "63a2ee4d93a85b90311a7197f1321fd0ce12ccbd652a2c95c45a761a21d3e920",
+      "size_bytes": 35420
+    },
+    "site/data/sub-06/maps/anchor_01b.webp": {
+      "sha256": "ad680d4327c859a2a6c82c943a3539b91a306fe7006e5b8ab1f5ef3f90154742",
+      "size_bytes": 50636
+    },
+    "site/data/sub-06/maps/anchor_04s.webp": {
+      "sha256": "035cabcd1b372714d049c1b77cc411a37ec8ea87354f3f704d0706e1d0cac10d",
+      "size_bytes": 96090
+    },
+    "site/data/sub-06/maps/bench_03s.webp": {
+      "sha256": "e4019223eb095e296288aa07acf13ce6ef0f16a68d42bf570b5248cb40106f2f",
+      "size_bytes": 39934
+    },
+    "site/data/sub-06/maps/birdcage_03s.webp": {
+      "sha256": "9d11fee494c55e5f78a58b59d463c7437d270c9f91861fc85bc686f63e40cb5a",
+      "size_bytes": 81786
+    },
+    "site/data/sub-06/maps/blowtorch_06s.webp": {
+      "sha256": "be6ad8e840a7df0ca49bdb0043616070ccce536a2caf39c3cbf5a2d337e8bd79",
+      "size_bytes": 90298
+    },
+    "site/data/sub-06/maps/boat_03s.webp": {
+      "sha256": "379bfac901d45f12c85f0b1030c305cebf7b5727baddd051294bbcec7a0da1d1",
+      "size_bytes": 83920
+    },
+    "site/data/sub-06/maps/boat_04s.webp": {
+      "sha256": "fffea8baf431124b1e805b6a6153ca0677ae5d89d16f98338661eb5c9d1b74f7",
+      "size_bytes": 55594
+    },
+    "site/data/sub-06/maps/boxer_shorts_01b.webp": {
+      "sha256": "fd5bc7a5fb953187b406433dfeb6b695615ee788e0a1dab92c2d8b88df726385",
+      "size_bytes": 103464
+    },
+    "site/data/sub-06/maps/boy_04s.webp": {
+      "sha256": "31340431d54dfdd5c1119b221a7ec92e744c32afdb7995788a5189e1535085ab",
+      "size_bytes": 39944
+    },
+    "site/data/sub-06/maps/broom_01b.webp": {
+      "sha256": "b075053c818a47bbfca9d5777f7681914575d917d8ef62c9dea0c271201b956e",
+      "size_bytes": 66634
+    },
+    "site/data/sub-06/maps/bumper_01b.webp": {
+      "sha256": "6347477a8dd83ce38db75329353d16a21f4b050370464a42e9adbe38db902dfa",
+      "size_bytes": 57918
+    },
+    "site/data/sub-06/maps/bunkbed_05s.webp": {
+      "sha256": "ec72384da03b726e7d61d7c7199c01cd41b6bc7246d672060dd704bcdbe70c24",
+      "size_bytes": 55648
+    },
+    "site/data/sub-06/maps/candelabra_05s.webp": {
+      "sha256": "c814e512f3dda9a75279a8fce82cbe6da8e9dd782a0ffcc988cf32ca5cc9a14a",
+      "size_bytes": 57634
+    },
+    "site/data/sub-06/maps/cannon_05s.webp": {
+      "sha256": "ae7aa2c0d84892f71fb14a6dd009b81ad032bc35d044381a6ad7b9cf20022374",
+      "size_bytes": 74390
+    },
+    "site/data/sub-06/maps/canoe_03s.webp": {
+      "sha256": "82dabda79a2dea3c3f769afcf8aad00a389df972fbe29635c3a80d05bbfbdb2f",
+      "size_bytes": 39826
+    },
+    "site/data/sub-06/maps/canoe_05s.webp": {
+      "sha256": "d6e7e3756c82c5424d01c5f600e1073b41409ad1ed3105225d14ed4ef048416b",
+      "size_bytes": 48706
+    },
+    "site/data/sub-06/maps/car_06s.webp": {
+      "sha256": "f423cc3ffbc03615336e249e7e2ed31af660f43169af04e3c64cd209f156e01e",
+      "size_bytes": 121476
+    },
+    "site/data/sub-06/maps/chair_03s.webp": {
+      "sha256": "9f6a092328953aa779c33fd95b5ce29a5401db26a9affc827b710d6f223a2bf3",
+      "size_bytes": 36120
+    },
+    "site/data/sub-06/maps/coat_03s.webp": {
+      "sha256": "97e4fb018d613443357297e52eed13313d1f49f0545ad1ec98510a2578bbfe6a",
+      "size_bytes": 65632
+    },
+    "site/data/sub-06/maps/computer_screen_05s.webp": {
+      "sha256": "a033a4c557201a8cb4b75fcb9819cf3eb2c419897abeb8248313c7ffd654c08f",
+      "size_bytes": 78340
+    },
+    "site/data/sub-06/maps/coverall_05s.webp": {
+      "sha256": "83b5a9ee6cb0f1e0bb503da4b643082fd78760db1437c60a546e3b16d39571a4",
+      "size_bytes": 70368
+    },
+    "site/data/sub-06/maps/cup_03s.webp": {
+      "sha256": "9edd1cec91e91039b16c9cb61d421267ca1c9683eb1661e782ecdacaeb68ff14",
+      "size_bytes": 129516
+    },
+    "site/data/sub-06/maps/curtain_06s.webp": {
+      "sha256": "6b952d52f8e3fc4b72a0d0e5bb88b3adb40fbc2076ba722d02a78b80f3ff6378",
+      "size_bytes": 106950
+    },
+    "site/data/sub-06/maps/dollhouse_04s.webp": {
+      "sha256": "2a4b2d72520ea72fd1cc92ba06d54fc74aff2518b39b32a895c7ba95eb2c0a7c",
+      "size_bytes": 79646
+    },
+    "site/data/sub-06/maps/dolphin_01b.webp": {
+      "sha256": "61f0254f17cc729a2f2a3e71d8847aef6485d6236809fdc49863e0c6792fa903",
+      "size_bytes": 109130
+    },
+    "site/data/sub-06/maps/donkey_04s.webp": {
+      "sha256": "58210aeff39553fe43590d7ed304ed8f799f75bd704f2a57ce42a0ecc043ac45",
+      "size_bytes": 133284
+    },
+    "site/data/sub-06/maps/easel_01b.webp": {
+      "sha256": "44a6029d2f6556f4da76cbf70257e7b1e9eebc08857237d763fde2c7723a7024",
+      "size_bytes": 58394
+    },
+    "site/data/sub-06/maps/elephant_03n.webp": {
+      "sha256": "c70bc62b36f86a38e22a35f19dd1456fc20e61fc5e6a9ebd1793efcea0813ecc",
+      "size_bytes": 108266
+    },
+    "site/data/sub-06/maps/face_01b.webp": {
+      "sha256": "63667fa80fd9d5196cbd8c95a5be7621a905451f640ebe0a313d414130c9175e",
+      "size_bytes": 64556
+    },
+    "site/data/sub-06/maps/face_05s.webp": {
+      "sha256": "fd78306047c2766c50d96ea3ed8fd2fcfefaaaa1c618a323b94498f6beccad65",
+      "size_bytes": 54746
+    },
+    "site/data/sub-06/maps/fence_03s.webp": {
+      "sha256": "27e59c177ed878145e8e7b092596b10ab3209b2c0071127ced2e7f6312d9030c",
+      "size_bytes": 76878
+    },
+    "site/data/sub-06/maps/floss_01b.webp": {
+      "sha256": "eb13f6b565589444b9501db5de73d60a1abb9a98d18e84d35b2ece709c18d2eb",
+      "size_bytes": 119496
+    },
+    "site/data/sub-06/maps/gearshift_01b.webp": {
+      "sha256": "3645f5b468868b28394344c1626347ddd41f56282092cab19beda811eeba0e92",
+      "size_bytes": 106558
+    },
+    "site/data/sub-06/maps/girl_04s.webp": {
+      "sha256": "f08a6c90ec13ff9f9b909e0fb92e1cf9dcfc660ae2bdcef9d3c5424ba573dfc9",
+      "size_bytes": 67536
+    },
+    "site/data/sub-06/maps/gondola_03s.webp": {
+      "sha256": "3669c3599abb91cc7f911a18b7c52b3d40cd24da66c237be225db774b90bb3cd",
+      "size_bytes": 56168
+    },
+    "site/data/sub-06/maps/guardrail_01b.webp": {
+      "sha256": "f68783c7d1dd192e4cf7e1373d9e050a4e70559f51aad095b5ce618e62e6d027",
+      "size_bytes": 57080
+    },
+    "site/data/sub-06/maps/guardrail_03s.webp": {
+      "sha256": "4ed4018a5b24ee48634815fc32052380519066ef3091f8ab41b8ce5e6f950828",
+      "size_bytes": 92980
+    },
+    "site/data/sub-06/maps/guardrail_05s.webp": {
+      "sha256": "bb231a8e91a7af0e6cbe0e461b57e2fd67ecd0b40ded0490734cdff253900099",
+      "size_bytes": 63770
+    },
+    "site/data/sub-06/maps/hammock_05s.webp": {
+      "sha256": "eb0649bce42d6a92512495aa2d76fa1f5fffc99ec374f58f62ac6e556c589235",
+      "size_bytes": 60288
+    },
+    "site/data/sub-06/maps/hamster_01b.webp": {
+      "sha256": "b593fcc5fcf2ace21825d29de77bd87f7858bab94e91c838679b753abcbd1473",
+      "size_bytes": 47848
+    },
+    "site/data/sub-06/maps/hedge_01b.webp": {
+      "sha256": "6cbd411159e1b33b268b3c22347767d573e82b3d43163b3437cd07c8586296c2",
+      "size_bytes": 106314
+    },
+    "site/data/sub-06/maps/hip_01b.webp": {
+      "sha256": "f913550b43393b5dc6b15879b25e9fbba728772235f4f8fc4a124e5a37a8a7c6",
+      "size_bytes": 44748
+    },
+    "site/data/sub-06/maps/hippopotamus_01b.webp": {
+      "sha256": "d4e36bf2d3fe3c058b3d40244b3e3709ba310a184d54306d681f5b17bed2d5c9",
+      "size_bytes": 140074
+    },
+    "site/data/sub-06/maps/horse_04s.webp": {
+      "sha256": "89bf0f3e64d629a940e5db37ce962ad1ab783ebd5ca77365d6b4428d2a9558ac",
+      "size_bytes": 38530
+    },
+    "site/data/sub-06/maps/hula_hoop_01b.webp": {
+      "sha256": "589379c73084e796c69663f0579f338ed987477b40a49f3c4c484c6380b76b37",
+      "size_bytes": 52914
+    },
+    "site/data/sub-06/maps/hula_hoop_03s.webp": {
+      "sha256": "3fe5a356a3d0664b7527e7ed590480c36723fe4671fd914aae078e8aa2cec843",
+      "size_bytes": 75268
+    },
+    "site/data/sub-06/maps/hula_hoop_04s.webp": {
+      "sha256": "b4d827f904dc7eb9274e26e65b981311c3ab14430317fb9aad1f4e38a87ef87c",
+      "size_bytes": 76526
+    },
+    "site/data/sub-06/maps/kimono_04s.webp": {
+      "sha256": "6ef011c4fb9f5b40b271c18120cc8751be62427d3519a2ff27b7059e95b515af",
+      "size_bytes": 83720
+    },
+    "site/data/sub-06/maps/leopard_04s.webp": {
+      "sha256": "ed5e3d12ce6c1924392d32bb6ea52ea655f951b27be62674d4ef0d80528433ea",
+      "size_bytes": 66768
+    },
+    "site/data/sub-06/maps/lion_01b.webp": {
+      "sha256": "734e8c86a48c96ea9255a5c0f701747a08bc3e6338437ea56c5dd947a67112ef",
+      "size_bytes": 41218
+    },
+    "site/data/sub-06/maps/man_04s.webp": {
+      "sha256": "39ea19d28c44ee6dd9242b15b3f659c157732dd709c1447845158f94f6ff243f",
+      "size_bytes": 50458
+    },
+    "site/data/sub-06/maps/mirror_05s.webp": {
+      "sha256": "5d1a2349e7700796e93d524250955a92e0758760b31e5c609c2ab4d859f7074a",
+      "size_bytes": 59244
+    },
+    "site/data/sub-06/maps/noise_ceiling.webp": {
+      "sha256": "76caaf5ae46d22b193c25242c5173bc4b14fa8fec83d8f27b83a1600f497d780",
+      "size_bytes": 75138
+    },
+    "site/data/sub-06/maps/odometer_05s.webp": {
+      "sha256": "508e91273ef2dc9f5feae40c8cfccd521f28313eb7ace24295643c7722b9bc8b",
+      "size_bytes": 69888
+    },
+    "site/data/sub-06/maps/otter_06n.webp": {
+      "sha256": "64346e7f40fdb8f445eb49cba977b897234ea80cc158aaecb942845e83d00fa8",
+      "size_bytes": 65230
+    },
+    "site/data/sub-06/maps/penguin_06s.webp": {
+      "sha256": "a51397168300964f085de85eb0e8ead136fd37592a337b2b7ffadeaa49849a3d",
+      "size_bytes": 72268
+    },
+    "site/data/sub-06/maps/phone_03s.webp": {
+      "sha256": "6868dd71767640fe039e17c4d2c84ca2dcd5a63c9a02a69b5dd865542339f528",
+      "size_bytes": 48480
+    },
+    "site/data/sub-06/maps/pogo_stick_03s.webp": {
+      "sha256": "172e4e495322c2361d9b4c1b10466deb206553409187257f6762a124cbf4efb1",
+      "size_bytes": 60232
+    },
+    "site/data/sub-06/maps/pogo_stick_05s.webp": {
+      "sha256": "63dbc718b3fe497478ce3ddb9923e1859d9cb891050e338bc14d76931c006e49",
+      "size_bytes": 75072
+    },
+    "site/data/sub-06/maps/possum_04s.webp": {
+      "sha256": "9ade1e6b92a959c70df37ae6b7c68e8e79d39ab18111df75a05033c9ddc242c0",
+      "size_bytes": 84196
+    },
+    "site/data/sub-06/maps/radiator_02n.webp": {
+      "sha256": "b08c2a60d111c0a4c196ef3c3b84df976920df5df01445f421531ac759b2e665",
+      "size_bytes": 47110
+    },
+    "site/data/sub-06/maps/railing_03s.webp": {
+      "sha256": "b667f91240858f4c83aa931841b9739ae5e4f4f8fadc10d15ee7e22a2f78162b",
+      "size_bytes": 78128
+    },
+    "site/data/sub-06/maps/rat_03s.webp": {
+      "sha256": "1b19e2e7a68a6047ceb0bfe6d77232aee8b51cc62ef46b7a602bf1e6fe6fb6b0",
+      "size_bytes": 60746
+    },
+    "site/data/sub-06/maps/ready_meal_05s.webp": {
+      "sha256": "5d3c981cb88e4b6b98477507fce24236b17c409493bf20a0d1ea16fac3156f85",
+      "size_bytes": 72124
+    },
+    "site/data/sub-06/maps/refrigerator_04s.webp": {
+      "sha256": "582e5c4cf36437d484bf6a89730b7e3ac529df51cbece1d62a60891df7b6d53f",
+      "size_bytes": 78208
+    },
+    "site/data/sub-06/maps/scoreboard_01b.webp": {
+      "sha256": "7ea28b2b67e7fb4ad4584ac12a2af9266e9cdcf4afe36e6636e2ff7143db4145",
+      "size_bytes": 96800
+    },
+    "site/data/sub-06/maps/scoreboard_06s.webp": {
+      "sha256": "b1cd8809905ce25c582c37314a1495d5d64b5eb625fee5805e20293b061d1002",
+      "size_bytes": 107472
+    },
+    "site/data/sub-06/maps/shower_cap_03s.webp": {
+      "sha256": "4877306225e1312b0ca1b860d821262a120710a48863d99f0bbbda97bd826b25",
+      "size_bytes": 72312
+    },
+    "site/data/sub-06/maps/sink_04s.webp": {
+      "sha256": "6da44d292f95624cee3f05e2eb4368cb349c2b6d0b9b5aaa4906ff2ce4efda20",
+      "size_bytes": 84204
+    },
+    "site/data/sub-06/maps/snorkel_02s.webp": {
+      "sha256": "eb8aa4a0a9590c28caed2a8a6b3e1f7bb99e78a4d3ef49d41ea1386bcd2d0a78",
+      "size_bytes": 122216
+    },
+    "site/data/sub-06/maps/snorkel_05s.webp": {
+      "sha256": "f421e0c9fda4ca6ec74c4f7fd138b0eb28dbfa970f7dbc0cd35b18b7e28f6f2b",
+      "size_bytes": 66554
+    },
+    "site/data/sub-06/maps/stopwatch_01b.webp": {
+      "sha256": "62fafeeb93b169642551841abeedb99664aa77e52eca06ea6466ce9ccceff2c5",
+      "size_bytes": 57480
+    },
+    "site/data/sub-06/maps/subway_03s.webp": {
+      "sha256": "7211585c2ac2ae93731e95300b5db14515926f88ecbcce46eae6400a541074da",
+      "size_bytes": 75564
+    },
+    "site/data/sub-06/maps/sweatsuit_03s.webp": {
+      "sha256": "5fa2ea010b8d5aaaa2c28c3ab36849bfde284f93559d63ec6ba41b7b9253ef0a",
+      "size_bytes": 37156
+    },
+    "site/data/sub-06/maps/sweatsuit_05s.webp": {
+      "sha256": "7c8065061c378b3a72ddafdd8c621327f0901d61f8148e68de1f19a7a0c9134c",
+      "size_bytes": 57376
+    },
+    "site/data/sub-06/maps/tent_04s.webp": {
+      "sha256": "46dd07624304adb1d8f44408570926bbd478c63a33aee7ac4cb65a252afca602",
+      "size_bytes": 109172
+    },
+    "site/data/sub-06/maps/thermostat_04s.webp": {
+      "sha256": "38cfcd6e716c43f2f3e92cf8070617147f694ad4e4758999cad6e5e7a5765aa1",
+      "size_bytes": 56116
+    },
+    "site/data/sub-06/maps/touchpad_04s.webp": {
+      "sha256": "19d5d84a9c74e9b2cf73d5e36a3de3a503bfa3923067633311ddbbee2254c94d",
+      "size_bytes": 63684
+    },
+    "site/data/sub-06/maps/tractor_05n.webp": {
+      "sha256": "a8fee00f3193d22617a277beb4e724dadbf4dd264f2da6cc267a5e5022c478a4",
+      "size_bytes": 64116
+    },
+    "site/data/sub-06/maps/train_03s.webp": {
+      "sha256": "326e5f7d68a20c9d234419e00e023283069e9aff9f3476546b4471bf8e0c2021",
+      "size_bytes": 91342
+    },
+    "site/data/sub-06/maps/ukulele_01b.webp": {
+      "sha256": "07bd92cf6f6d899175f6700d7ee4a41bf7419a35d7e710d6c829ad58fad40461",
+      "size_bytes": 69066
+    },
+    "site/data/sub-06/maps/ukulele_05s.webp": {
+      "sha256": "6dd8c1297e0cb2a29c7bf96eb71ff13a77659deaef6bd610b7deeb53d1b2544b",
+      "size_bytes": 101704
+    },
+    "site/data/sub-06/maps/undershirt_02s.webp": {
+      "sha256": "3cdd882bc9b8fc8f7b281cad77561cd5d032e7d6e45711bb25ad920fed6d9364",
+      "size_bytes": 123352
+    },
+    "site/data/sub-06/maps/videocassette_03s.webp": {
+      "sha256": "0ff2b27ce916d46d0894bf87e5b62b2899bad70834ebc9178db24b79661b6b37",
+      "size_bytes": 68354
+    },
+    "site/data/sub-06/maps/windowsill_05s.webp": {
+      "sha256": "56fa1b7c25cebe68a1df783df261e5351d68eae30230d33ba9e711e763581ebb",
+      "size_bytes": 65150
+    },
+    "site/data/sub-06/maps/wolf_03s.webp": {
+      "sha256": "90d7b6658d2d992b1d5af603dbfaea79f8c94d33ec552325bae90ec291f459e2",
+      "size_bytes": 50152
+    },
+    "site/data/sub-06/maps/woman_03s.webp": {
+      "sha256": "71b5e329ab7e561ee49355824e4c1fa8ccd1585d74ab2842aa9c12657c8fc06e",
+      "size_bytes": 71172
+    },
+    "site/data/sub-06/surf_bg.webp": {
+      "sha256": "0221a1ba262e8dba2955a1c8a25e643003d95c8203431d3acb39278d890a1ebb",
+      "size_bytes": 50520
+    },
+    "site/data/sub-06/surf_labels_rois.png": {
+      "sha256": "0e78bf3c6cb9e3af3275206a2d6b2c532cc9b94b6e07fa6d2b67693fcf5fc072",
+      "size_bytes": 8934
+    },
+    "site/data/sub-06/surf_labels_selected.png": {
+      "sha256": "ca8e9098a4efa72abaf0186aeffdcec7e36661dda391db4f37cc2942ef82621c",
+      "size_bytes": 7137
+    },
+    "site/data/sub-06/surf_lookup.webp": {
+      "sha256": "5807505d8518eca663b972481bf7b4072aa70888a5ee28c1defffe830208b587",
+      "size_bytes": 206410
+    },
+    "site/data/task.json": {
+      "sha256": "78b72538c1f28edf45ba6b4a1e0240843e189d0a6fc5d571a629678c0cc15212",
+      "size_bytes": 10262
+    },
+    "site/index.html": {
+      "sha256": "9a9e00d80c7ffead80fa136c05ce399d2a7fead50d96e712a4d191914068164a",
+      "size_bytes": 8560
+    },
+    "site/js/colormap.js": {
+      "sha256": "4eff533dea1144912db4cd90081efafb72d95a9d4847d86c44197ef998c32080",
+      "size_bytes": 2587
+    },
+    "site/js/compose.js": {
+      "sha256": "9c3f44d2050534e5fcacea7adbc86bcd8847defc901224e822e53e81da82e80d",
+      "size_bytes": 1854
+    },
+    "site/js/main.js": {
+      "sha256": "dcec260d512bb62b00b94d6839974291026092b5854dce2d7a0247f93be407f4",
+      "size_bytes": 24457
+    },
+    "site/js/outline.js": {
+      "sha256": "b6a9d1e1852d9430910cc37994313f06653d07f342483da4a0eb5661cefcbb21",
+      "size_bytes": 316
+    },
+    "site/js/ranking.js": {
+      "sha256": "912ec75a0baf569e78a87a5983420c97f287607ff9e3a55b705dd0d69205b45a",
+      "size_bytes": 3935
+    },
+    "site/js/schematic.js": {
+      "sha256": "a0a809c334b83ad1f1bc79abd8ce997339063d813ea2a0f4f5b9238b26385ab3",
+      "size_bytes": 3427
+    },
+    "site/js/viewer.js": {
+      "sha256": "c7c186063c0a60a74ae9e9e9d5d495709095209445e7b3400c5bb8906526b445",
+      "size_bytes": 13936
+    },
+    "site/js/zoom.js": {
+      "sha256": "d81ca6cb43fd0f2d298b439728a70f5ab462d5796d9b3baef1406b9635f5fc66",
+      "size_bytes": 873
+    }
+  },
+  "recorded_at": "2026-12-11T00:33:43+00:00",
+  "repository": {
+    "branch": null,
+    "commit": null,
+    "dirty": true,
+    "remote": null,
+    "toplevel": "/home/pbellec/git/things.dash"
+  },
+  "schema": "airoh/provenance/1",
+  "tasks": [
+    "run-entries",
+    "run-site"
+  ]
+}

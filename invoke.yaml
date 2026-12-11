@@ -1,0 +1,84 @@
+# invoke.yaml
+
+source_data_dir: source_data
+output_data_dir: output_data
+
+# Registered-access CNeuroMod data, retrieved by `invoke fetch` (see source_data/CONTENT.md).
+# fetch clones the superdataset into output_dir at `ref` (its own copy: no other checkout is
+# touched), installs the `subdatasets` below and gets only the files listed by
+# analysis/sources.py. Each subdataset is also declared under `datasets:` so that MANIFEST.json
+# records the commit it sat at.
+cneuromod:
+  url: https://github.com/courtois-neuromod/cneuromod.all
+  dir: source_data/cneuromod.all
+  ref: 47f1fdc   # cneuromod.all main on 2026-12-08
+  jobs: 8
+
+datasets:
+  cneuromod_all: {url: https://github.com/courtois-neuromod/cneuromod.all,
+                  output_dir: source_data/cneuromod.all}
+  things_glmsingle: {output_dir: source_data/cneuromod.all/things/glmsingle}
+  things_bids: {output_dir: source_data/cneuromod.all/things/bids}
+  floc_rois: {output_dir: source_data/cneuromod.all/floc/rois}
+  anat_smriprep: {output_dir: source_data/cneuromod.all/anat/smriprep}
+  anat_pycortex: {output_dir: source_data/cneuromod.all/anat/pycortex}
+
+# `invoke run`: entries built into site.dir/data (sub-01, 02, 03, 06, all in T1w).
+build:
+  entries: ["01", "02", "03", "06"]
+  surface_dpi: 160          # montage render (8 x 9 in figure): 1280 x 1440 before cropping
+  flat_height_px: 720       # flat map picture height; width from the flat extent
+  flat_zoom_margin_px: 24   # the flat map opens on the box around all ROIs, padded by this
+  top_n: 10                 # images listed per ROI and ranking (each gets a response map)
+  response_clip: 4.0        # colour limit of the response maps (z-scored betas)
+  response_floor: 1.0       # |z| below this is stored as 0 (threshold slider minimum)
+  response_fwhm_mm: 5.0     # response maps: Gaussian smoothing, then z-scored again per voxel
+  response_min_cluster: 10  # response maps: clusters of |z| >= response_floor below this are dropped
+
+# Concept pictures of the image lane: THINGSplus public-domain images (osf.io/jum2f,
+# images_THINGSplus-CC0.zip), downloaded by `invoke fetch-public`. Never the stimuli themselves.
+thumbnails:
+  url: https://osf.io/download/wb36u/
+  zip: source_data/thingsplus/images_THINGSplus-CC0.zip
+  size_px: 96
+  webp_quality: 70
+  # Per-stimulus picture choices reviewed by Lune (2026-12-09/10, side by side with the stimuli):
+  # an openly licensed picture (open:<id>), own or stand-in concept, or - for a text card.
+  # Stimuli of concepts not listed get their own picture.
+  pictures: analysis/pictures.tsv
+  # Openly licensed copies of THINGS images (Martin Hebart's annotations), with their credits;
+  # downloaded by `invoke fetch-public` into open_dir, shown whole, scaled to fit open_px.
+  open_table: analysis/open_pictures.tsv
+  open_dir: source_data/open_pictures
+  open_px: 128
+
+# The static site (`invoke run-site`, `serve`): site/ sources + brainsprite.js + data/.
+site:
+  src: site
+  dir: output_data/site
+  port: 8000
+  max_bytes: 40000000       # `verify-site` budget for the whole site (as floc.dash, retinotopy.dash; built: 37 MB)
+
+manifest_file: source_data/MANIFEST.json
+provenance_file: output_data/PROVENANCE.json
+provenance_hash_max_bytes: 104857600
+
+verify:
+  skip_checks: [task_list]
+  ignore_paths:
+    - ruff.toml
+    - .fetch_failures.json
+    - cndash/*
+    - src/cndash/*
+    - anat/*
+    - floc/*
+    - things/*
+    - tpl-*
+    - sub-*
+    - data/*
+    - output_data/site
+    - output_data/site/*
+    # Paths inside cneuromod.all subdatasets named in source_data/CONTENT.md.
+    - anatomicals/*
+    - rois/*
+  max_tracked_bytes: 52428800

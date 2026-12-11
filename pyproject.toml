@@ -1,0 +1,27 @@
+[project]
+name = "things-dash"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "airoh[datalad]>=0.6.0",
+    "cndash",
+    "invoke",
+    "nilearn>=0.14.1",
+    "matplotlib>=3.11",
+    "ruff",
+    "pytest",
+]
+
+[tool.uv.sources]
+cndash = { git = "https://github.com/courtois-neuromod/cneuromod.dash.code", rev = "b5dfcbf6e0f8f085081bb9a0ba7591744d0abfd3" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["source_data", "output_data", ".venv", ".git"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["source_data", "output_data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]

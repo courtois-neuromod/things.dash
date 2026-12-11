@@ -1,0 +1,120 @@
+{
+  "assets": {
+    "anat_pycortex": {
+      "datalad_id": "77f50c61-82aa-4f3a-ae7c-9b3b6e3f7cdf",
+      "declared_source": null,
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "96131fbc75baf3ffee186f5530801329051e3453",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/anat.pycortex.git",
+        "toplevel": "/home/pbellec/git/things.dash/source_data/cneuromod.all/anat/pycortex"
+      },
+      "is_symlink": false,
+      "mode": "datalad",
+      "mtime": "2026-12-09T16:21:48+00:00",
+      "path": "source_data/cneuromod.all/anat/pycortex",
+      "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/anat/pycortex",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "anat_smriprep": {
+      "datalad_id": "f3ef9683-0a58-4d2b-b4eb-d33d8fc3fd2b",
+      "declared_source": null,
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "e64619e2839d6ad5babb58ce029c22aa86f14c5e",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/anat.smriprep.git",
+        "toplevel": "/home/pbellec/git/things.dash/source_data/cneuromod.all/anat/smriprep"
+      },
+      "is_symlink": false,
+      "mode": "datalad",
+      "mtime": "2026-12-09T16:21:49+00:00",
+      "path": "source_data/cneuromod.all/anat/smriprep",
+      "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/anat/smriprep",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "cneuromod_all": {
+      "datalad_id": "8d29aa4a-b016-4e8e-ac87-fa9b8b8a9359",
+      "declared_source": "https://github.com/courtois-neuromod/cneuromod.all",
+      "exists": true,
+      "git": {
+        "branch": "HEAD",
+        "commit": "47f1fdc5a71cfd07e6c21b888d5eb078feb83189",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/cneuromod.all",
+        "toplevel": "/home/pbellec/git/things.dash/source_data/cneuromod.all"
+      },
+      "is_symlink": false,
+      "mode": "datalad",
+      "mtime": "2026-12-09T16:21:45+00:00",
+      "path": "source_data/cneuromod.all",
+      "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "floc_rois": {
+      "datalad_id": "64b59aaf-4a0b-47c8-867e-fb47ecf01988",
+      "declared_source": null,
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "a9f73a553d9144d9374b0214c4e0b2def1e89434",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/floc.rois.git",
+        "toplevel": "/home/pbellec/git/things.dash/source_data/cneuromod.all/floc/rois"
+      },
+      "is_symlink": false,
+      "mode": "datalad",
+      "mtime": "2026-12-09T16:21:51+00:00",
+      "path": "source_data/cneuromod.all/floc/rois",
+      "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/floc/rois",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "things_bids": {
+      "datalad_id": "5151ad3c-321e-4111-abf0-95fee0dcbb90",
+      "declared_source": null,
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "b17d3697171824c198ebc6f15fe7ceee9a1f526f",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/things.git",
+        "toplevel": "/home/pbellec/git/things.dash/source_data/cneuromod.all/things/bids"
+      },
+      "is_symlink": false,
+      "mode": "datalad",
+      "mtime": "2026-12-09T16:21:56+00:00",
+      "path": "source_data/cneuromod.all/things/bids",
+      "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/things/bids",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "things_glmsingle": {
+      "datalad_id": "48db661d-fcef-44ba-a2bc-4bb04f8fd3d5",
+      "declared_source": null,
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "402583d98abd59a243f400f79af0751ade7c43bf",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/things.glmsingle.git",
+        "toplevel": "/home/pbellec/git/things.dash/source_data/cneuromod.all/things/glmsingle"
+      },
+      "is_symlink": false,
+      "mode": "datalad",
+      "mtime": "2026-12-09T16:21:58+00:00",
+      "path": "source_data/cneuromod.all/things/glmsingle",
+      "resolved_path": "/home/pbellec/git/things.dash/source_data/cneuromod.all/things/glmsingle",
+      "sha256": null,
+      "size_bytes": null
+    }
+  },
+  "recorded_at": "2026-12-09T16:45:45+00:00",
+  "schema": "airoh/manifest/1"
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CNeuroMod-THINGS: the images each region prefers</title>
+  <meta name="description" content="For each face, place and body region of four CNeuroMod participants, the THINGS images with the strongest response, and the whole-brain response to each of them.">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <noscript><p class="error">This viewer needs JavaScript.</p></noscript>
+  <div id="app">
+    <header id="header">
+      <h1 id="title">CNeuroMod-THINGS: the images each region prefers</h1>
+      <div class="view-switch" role="tablist" aria-label="Page">
+        <button type="button" class="btn" role="tab" id="tab-brain" aria-controls="panel-brain" aria-selected="true">Image viewer</button>
+        <button type="button" class="btn" role="tab" id="tab-nc" aria-controls="panel-brain" aria-selected="false" tabindex="-1">Noise ceiling</button>
+        <button type="button" class="btn" role="tab" id="tab-dist" aria-controls="panel-brain" aria-selected="false" tabindex="-1">Distributions</button>
+        <button type="button" class="btn" role="tab" id="tab-paradigm" aria-controls="panel-paradigm" aria-selected="false" tabindex="-1">Paradigm</button>
+      </div>
+      <div id="selectors">
+        <label class="selector">Participant <select id="entry"></select></label>
+        <label class="selector" id="rank-selector">Ranked by <select id="rank">
+          <option value="best">best voxel</option>
+          <option value="mean">ROI mean</option>
+        </select></label>
+        <label class="selector" id="layer-selector">Regions <select id="layer"></select></label>
+      </div>
+    </header>
+    <div id="viewer-status" class="status" role="status"></div>
+
+    <main id="panel-brain" role="tabpanel" aria-labelledby="tab-brain">
+      <div id="layout">
+        <div id="col-images">
+          <section class="lane" id="lane-images">
+            <div class="lane-header">
+              <h2 id="images-title">Top images</h2>
+            </div>
+            <label class="selector region-selector">Region <select id="roi" aria-label="Region whose top images are shown"></select></label>
+            <p id="roi-about" class="hint"></p>
+            <p id="images-hint" class="hint">Click an image to see the brain's response to it.</p>
+            <div id="cards" class="cards" tabindex="0" aria-label="Top images (scroll for more)"></div>
+            <p id="no-ranking" class="hint" hidden></p>
+            <div id="credits" class="credits" hidden></div>
+          </section>
+        </div>
+        <div id="col-dist" hidden>
+          <section class="lane" id="lane-dist">
+            <div class="lane-header"><h2 id="dist-title">Distributions</h2></div>
+            <label class="selector region-selector">Region <select id="dist-roi" aria-label="Region whose distribution is shown, highlighted in the brain"></select></label>
+            <p class="hint" id="dist-about"></p>
+            <div id="dist-legend" class="dist-legend hint"></div>
+            <div id="dists" class="dists"></div>
+          </section>
+        </div>
+        <div id="col-brain">
+          <section class="lane">
+            <div class="lane-header">
+              <h2>Brain</h2>
+              <div id="view-tabs" class="view-switch" role="group" aria-label="View"></div>
+              <div id="regions-mode" class="view-switch" role="group" aria-label="Regions"></div>
+              <label class="opt" id="zoom-row" hidden><input type="checkbox" id="zoom" checked> zoom on the visual ROIs</label>
+              <span class="hint" id="brain-hint">Drag to move · click a region to rank its images</span>
+            </div>
+            <div id="brain-box" class="brain-box"></div>
+            <div id="readout" class="brain-readout" aria-live="polite"></div>
+            <p id="layer-about" class="hint"></p>
+          </section>
+        </div>
+        <div id="col-controls">
+          <section class="lane">
+            <div class="lane-header"><h2 id="value-title">Noise ceiling</h2></div>
+            <p id="value-about" class="hint"></p>
+            <label class="field"><span><span id="threshold-label">≥</span> <output id="threshold-value"></output></span>
+              <input type="range" id="threshold" step="0.05">
+            </label>
+            <div class="colorbar"><span id="colorbar-lo"></span><span id="colorbar" class="bar"></span><span id="colorbar-hi"></span></div>
+            <label class="opt" id="negative-row"><input type="checkbox" id="negative"> show negative responses</label>
+          </section>
+        </div>
+      </div>
+
+      <section class="lane sources">
+        <div class="lane-header"><h2>Where it comes from</h2></div>
+        <p>Pictures: the photographs shown in the scanner may not be redistributed. Where an openly licensed copy of the stimulus, or a close openly licensed picture, was found online (annotations by Martin Hebart, reviewed one by one), the card shows it, whole and credited under the images. Otherwise the card shows the public-domain THINGSplus picture of the image's concept (<a href="https://doi.org/10.3758/s13428-023-02110-8">Stoinski et al., 2024</a>) or of a closer concept, named on the card. Where no picture is close enough, a text card names the concept and whether the stimulus shows a face, a body or a scene. Flags (face, body, scene) describe the stimulus itself (manual annotations of the dataset).</p>
+        <p>Each participant saw up to 4,320 THINGS photographs (720 concepts, 6 per concept), each up to three
+        times over the sessions. GLMsingle estimated one response (beta, z-scored per voxel) per image,
+        averaged over its three repetitions; only images with three answered repetitions are ranked
+        (about 3,200 per participant). Within each fLoc region, the up-to-50 voxels with the highest
+        noise ceiling are kept; images are ranked by their response in the best of these voxels, as in
+        the paper's Fig. 5 and Table S2, or by the mean over them. Released in <code>things/glmsingle</code>
+        (<code>descriptive/</code>, <code>stat-imageBetas</code>, <code>stat-noiseCeilings</code>). Regions:
+        <code>floc/rois</code> (sub-06, who did not do fLoc: noise-ceiling masks within the group parcels).
+        T1w and meshes: <code>anat/smriprep</code>; flat patches: <code>anat/pycortex</code>.
+        Response maps (not the rankings) are smoothed (<span id="fact-fwhm">5</span> mm FWHM, within the
+        brain mask) and z-scored again per voxel over all the participant's images; they show
+        |z| ≥ <span id="fact-floor">1</span> in clusters of at least <span id="fact-cluster">10</span> voxels,
+        and the voxel at mid-depth of the cortex on the surface and flat views.</p>
+        <p class="hint">St-Laurent M, Pinsard B, Contier O, et al. CNeuroMod-THINGS, a densely-sampled fMRI
+        dataset for visual neuroscience. <cite>Scientific Data</cite> 13, 141 (2026),
+        <a href="https://doi.org/10.1038/s41597-026-06591-y">doi:10.1038/s41597-026-06591-y</a>.
+        THINGS: Hebart et al. (2019), <a href="https://doi.org/10.1371/journal.pone.0223792">doi:10.1371/journal.pone.0223792</a>.
+        Registered access: <a href="https://docs.cneuromod.ca/">docs.cneuromod.ca</a>.</p>
+      </section>
+    </main>
+
+    <main id="panel-paradigm" role="tabpanel" aria-labelledby="tab-paradigm" hidden>
+      <section class="lane">
+        <div class="lane-header"><h2>Paradigm</h2></div>
+        <p>A continuous recognition task. Each trial shows one THINGS photograph; the participant
+        answers whether they have seen it before (in this session or an earlier one) and how sure they
+        are, with four buttons whose mapping is flipped from trial to trial. Each image is shown up to three
+        times over the sessions.</p>
+        <dl class="facts">
+          <dt>Trial</dt><dd id="fact-trial"></dd>
+          <dt>Run</dt><dd id="fact-run"></dd>
+          <dt>Per participant</dt><dd>up to 4,320 images, 3 repetitions each</dd>
+          <dt>Acquisition</dt><dd id="fact-acq"></dd>
+        </dl>
+        <figure class="schematic">
+          <figcaption class="hint" id="trials-caption"></figcaption>
+          <div id="trials"></div>
+          <div id="trials-legend" class="legend"></div>
+        </figure>
+      </section>
+    </main>
+  </div>
+  <script src="brainsprite.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
